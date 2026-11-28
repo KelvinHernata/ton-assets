@@ -19,6 +19,9 @@
 - address: 0:bff0c5bda58b1617490640103c7b8ca9f35707beec9d8998ee01efe55487cc22
   name: TONWIFHAT
   symbol: $TWIF
+- address: 0:3a9646acd9cfb6235585d6802c6731e0b42e3ffb67ffd3e3976e1be1fdcf4afe
+  name: '1 Gram And A Dream '
+  symbol: 1GRAM
 - address: 0:7ae20d583482ea98f15d8c6d7fbb15aa0843f4558d78d58da93f42f560305d4c
   name: 1PLAYER TOKEN
   symbol: 1PTON
@@ -490,6 +493,9 @@
 - address: 0:7d7b64496899d7fed00b0c14b221be688f460724b6bc16772c17ee4c8d7a256d
   name: GM
   symbol: GM
+- address: 0:3af574125db07acd7bf7ea64c56a26b30814ae2e3ff34fab47e389baa21be31a
+  name: Gram Morning
+  symbol: GM
 - address: 0:f495a8a4d0580757c68d7d185e6e2f060c6daba43c8a1977a6d0c05fc9afc4c3
   name: GoMining
   symbol: GOMINING
@@ -502,12 +508,21 @@
 - address: 0:265c22d037a3dc80a3212bdd7f6c03ea6d2bf2882c38799440212b644a2edf51
   name: Goy Token
   symbol: GOY
+- address: 0:3a6fda7720bc0b91c2a23ab6be05ed578d946d41613930f0698d92edb8647195
+  name: Official Gram mascot
+  symbol: GRAMIO
+- address: 0:3a08e807b3c76bf4497d5ad85d6d7a4af2da07c2463ce35419de3b71b39f5b7b
+  name: GRAM SEASON
+  symbol: GRAMSEASON
 - address: 0:44e80f4f7fb0c670e5639f3a11fe41288b4b86812051553e0632c6c4a88a1309
   name: GRAND
   symbol: GRAND
 - address: 0:714b940b57df65eeacc6129133d795a79f2eae088c7a66fde7fc8aed22346036
   name: Mr Greene
   symbol: GREENE
+- address: 0:3a3fa3bf5c31f454d15e74266ea292fb7bc51d4aa1fd604702d9bc334a3b58ca
+  name: Grem
+  symbol: GREM
 - address: 0:b8ef4f77a17e5785bd31ba4da50abd91852f2b8febee97ad6ee16d941f939198
   name: Grm
   symbol: GRM
@@ -598,6 +613,9 @@
 - address: 0:eacfb2d3c208f4d7a9224e24a8a0cfdfb7c92f78bd8fe298f87e4266b1457f6a
   name: KAKAXA
   symbol: KAKAXA
+- address: 0:aad527640c4d8fd555a76b63701033ad768a24967db935c20811bd3785b347c0
+  name: Kissed Frogs
+  symbol: KFROG
 - address: 0:922cb550f2a76112a65429a88a53b17ab157e734f990e05b02a42a3ca25a3bf7
   name: Kito
   symbol: KITO
@@ -670,6 +688,9 @@
 - address: 0:741ce947015e65f7becd4c3df7ce483339a9f82010580af9832e30dff41d485f
   name: Commander
   symbol: MANDER
+- address: 0:3aeb1b3d716995585583c129701b97bc052d7f25f6f67365625ad4b17b59ec7d
+  name: Marg
+  symbol: MARG
 - address: 0:63130f9239ef325769086c65591abb0fa4b4da6a800e13cec219723671ae1777
   name: Margaritis
   symbol: MARGA
@@ -703,6 +724,9 @@
 - address: 0:c03e00810c16fe1ec6046b8a280bbc6451c8e30059500e975862f3deabd0157c
   name: MERO Mercury Coin
   symbol: MERO
+- address: 0:3afca4dc64e4487af778cf0f462469a96962abcdd8b1a1df09d5f59f9b8afb63
+  name: Make Gram Great Again
+  symbol: MGGA
 - address: 0:e14978fe762e96a3afff3ea779d5d1d91de97431079a7a09a10969beb64c30b5
   name: Microdiving
   symbol: MIC
@@ -820,9 +844,6 @@
 - address: 0:23d7c2a2e2c1b8ec05dbd78368df9167acc341c42dae1dcb887a3243cab77a55
   name: PAPA CARLO
   symbol: PC
-- address: 0:4556e13b4584b3977e600a03fc2d4ff3a670529d8b16961f5da08c2c213d340c
-  name: PD
-  symbol: PD
 - address: 0:a6f8acc9ea469c2bd961ae739a1d1f96d4a2469be1f8d796c482c234e085530c
   name: PDF Miner Boost
   symbol: PDFB
@@ -901,6 +922,9 @@
 - address: 0:0e42d12497489edbe964b5aad1039b544bd3cbea4b9e028290737896d7e7ae9e
   name: Premium
   symbol: PREMIUM
+- address: 0:1b33f4181f765eb1f74f22e8c3e75132e17a06cb4e41b888819eaaf635d12039
+  name: GRAM PRINTER
+  symbol: PRINTGRAM
 - address: 0:5524318594eac5dd60532de261d97392cbe71f5760746593265f58413514ceb3
   name: Prolific
   symbol: PRO
@@ -1129,9 +1153,6 @@
 - address: 0:2e5da12f367517237869a5e435c65eb1516b4518f2852e8433637a80e5496beb
   name: Seahava token
   symbol: SVV
-- address: 0:60e7b1c32c577ddb496a7cf4d7bc630434b0f6a129adada4f744379f89c8bcc7
-  name: Dog Wif Shapka
-  symbol: Shapka
 - address: 0:b6e336e6c8e34cfa6dc37820984290d18a29c68cebb67021debf0505196bdda2
   name: Spotty
   symbol: Spotty

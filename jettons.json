@@ -199,6 +199,20 @@
   ]
  },
  {
+  "address": "0:6e3660122a15987a5f9861905d3a8c7b346036b31de2402c3f50b38c82e7af38",
+  "decimals": 9,
+  "description": "FARM is the official token of FarmTG, a TON-native Telegram mini app that blends social farming, on-chain NFTs, and play-to-earn mechanics.",
+  "image": "https://farm.w.cm/images/farmToken.png",
+  "name": "Harvest Finance",
+  "social": [
+   "https://t.me/farmtg"
+  ],
+  "symbol": "FARM",
+  "websites": [
+   "https://farm.w.cm"
+  ]
+ },
+ {
   "address": "0:1b6e0a915e49599a65f97b237e22f3b9c9335ab72574fa5abca4ff085dee7280",
   "description": "WE ARE SWIMMIN TO THE TOP LIKE A DOLPHIN THROUGH THE SEA",
   "image": "https://www.geckoterminal.com/_next/image?url=https%3A%2F%2Fassets.geckoterminal.com%2F78f21v1ko5isdz1sm7o4hc0t6w4s&w=128&q=75",
@@ -255,6 +269,20 @@
    "https://t.me/grok_with_ton"
   ],
   "symbol": "GWT"
+ },
+ {
+  "address": "0:0fd2f0a8b86f4d387f57ed8f1dc6175fe9ef21734557508e73f302fe0bf8180b",
+  "description": "The official utility token of the Hell Gems Telegram mini-game. Mine depths, merge skeleton armies, complete quests, and participate in community events to earn in-game rewards.",
+  "image": "https://tg.hellgems.com/token.png",
+  "name": "Hell To Floor",
+  "social": [
+   "https://t.me/HellGemsCommunity",
+   "https://x.com/hellgems"
+  ],
+  "symbol": "HELL",
+  "websites": [
+   "https://hellgems.com"
+  ]
  },
  {
   "address": "0:9533390ea73a03236882751de4c7711a326931ebd931cfdb805db871810bc278",
@@ -326,6 +354,17 @@
   ]
  },
  {
+  "address": "0:b9930254f2e73b724e8204e495584086c2599515ff5a5f78e7d408f6900a527b",
+  "description": "Mighty Arm ($MARM) is a community-driven reward token on TON inspired by the iconic Telegram Gift. Built around strength, diamond hands, and holders with a strong grip. Every trade fuels rewards for the community. Flex your wallet. Join the Mighty Arm.",
+  "image": "https://i.ibb.co/bM1qKmQP/arm.jpg",
+  "name": "Mighty Arm",
+  "social": [
+   "https://t.me/MightyARM_buy",
+   "https://x.com/marm_ton"
+  ],
+  "symbol": "MARM"
+ },
+ {
   "address": "0:aa8cbb7715a47e53a0fc36984e048d0328b918ed1deb92ad84c1ddf10fa4c366",
   "description": "Meta Miner is mining based on the DePin principle",
   "name": "Meta Miner",
@@ -380,6 +419,13 @@
    "https://t.me/prvn_oficial"
   ],
   "symbol": "PRVN"
+ },
+ {
+  "address": "0:37b9571e0987a1cd33ec3edfd265a9e5ea0a228db82b189bd182cbeb06b5746e",
+  "description": "The new Telegrum Intern",
+  "image": "https://i.ibb.co/99c0jS05/Pump.jpg",
+  "name": "Pumpkin Jeremy",
+  "symbol": "PUMPJ"
  },
  {
   "address": "0:c5ca7aecb7380b32151c409b119e087c4d75cd95dea4dee4f9efdd0db9540088",
@@ -1075,6 +1121,20 @@
   "symbol": "AGENTPI",
   "websites": [
    "https://agent-pi.com/"
+  ]
+ },
+ {
+  "address": "0:a297f302af6545ed849c07880838ce6baa2fa23bbfc183270128adb3213ca133",
+  "description": "AiTon is a GameFi and AI-powered mining ecosystem on TON.",
+  "image": "https://cdn.jsdelivr.net/gh/2022vg21-ux/aiton-assets@main/brightpng.png",
+  "name": "AiTon",
+  "social": [
+   "https://t.me/ton4btc",
+   "https://t.me/iAiTon_bot"
+  ],
+  "symbol": "AiT",
+  "websites": [
+   "https://wp.aiton.app"
   ]
  },
  {
@@ -3040,6 +3100,20 @@
   ]
  },
  {
+  "address": "0:cf1a39b83d4f350decf6ae6405414da1c3f8bc86eb7919353dd473adcd96cf11",
+  "description": "$DROPEE is the single token that links every game in the Dropee ecosystem, unlocking premium features and boosters while rewarding players for their engagement.",
+  "image": "https://bafybeicwqb5qvewmz5psmvmyunmrl7boavhtroq7gf2kbvqwlzyjjnpbai.ipfs.w3s.link/image.png",
+  "name": "$DROPEE",
+  "social": [
+   "https://t.me/DropeeBot",
+   "https://x.com/dropee_app"
+  ],
+  "symbol": "DROPEE",
+  "websites": [
+   "https://dropee.xyz"
+  ]
+ },
+ {
   "address": "0:23079e337558e92f242d1ffac54c62b3dd5eccd9b81b479a4448004a3962877d",
   "decimals": 9,
   "description": "DRZ - Drazze official token",
@@ -4484,6 +4558,20 @@
   ]
  },
  {
+  "address": "0:dda86eb0816b2c4d925e96c847e4377b46d502106a7051c0fbb2bcc532e12b19",
+  "description": "Ginger Cookies \u2014 community meme token on TON.\nMax supply: 100,000,000 GCookie.\n",
+  "image": "https://i.ibb.co/gZ47sgRc/0e3759b6cebc.webp",
+  "name": "Ginger Cookies",
+  "social": [
+   "https://x.com/GingerCookieTon",
+   "https://t.me/cookie_cto_chat"
+  ],
+  "symbol": "GCookie",
+  "websites": [
+   "https://dexscreener.com/ton/EQDdqG6wgWssTZJelshH5Dd7RtUCEGpwUcD7srzFMuErGZBo"
+  ]
+ },
+ {
   "address": "0:4fa6b3bb116d40d75d02e19ec9ab6b65ff63f1106cd82704d2fd482499a94ef8",
   "description": "GoldAge ingame currency.",
   "image": "https://play.goldage.io/token/logo.png",
@@ -4925,6 +5013,21 @@
   "symbol": "HASHCASH",
   "websites": [
    "https://memhash.org/"
+  ]
+ },
+ {
+  "address": "0:f64fb5b2d59fe3b94e44e8f079cc37f0b8095324df3a063657ade704b7134891",
+  "description": "PVP next-gen play to earn",
+  "image": "https://playhattori.io/token/icon-hattori.png",
+  "name": "Hattori",
+  "social": [
+   "https://t.me/hattorigame",
+   "https://discord.com/invite/hattoriofficial",
+   "https://x.com/Hattorigame"
+  ],
+  "symbol": "HATTORI",
+  "websites": [
+   "https://playhattori.io/"
   ]
  },
  {
@@ -5449,7 +5552,7 @@
  {
   "address": "0:60d5dd52b195d2283f98aa586c2a809c79f72a453362bde3071ece50cf789a4b",
   "description": "Monkey Puppet is a popular Telegram sticker pack and a global meme sensation! By incorporating the StickerPack meta on TON, in addition to being a viral meme, Monkey Puppet ($KENTO) is set to captivate the TON community. Join our community today!",
-  "image": "https://tlgrm.eu/_/stickers/737/447/737447c4-c797-4724-aa01-6448faef4d97/256/4.webp",
+  "image": "https://i.ibb.co/S4JRY3dW/kento-logo-1.png",
   "name": "Monkey Puppet",
   "social": [
    "https://t.me/MonkeyPuppetKento",
@@ -5604,6 +5707,20 @@
    "https://x.com/KilogramOnTon"
   ],
   "symbol": "KILO"
+ },
+ {
+  "address": "0:f60cfe8173f2a9cba5057ff0b50146ac0aad798c347da2d9c4a46b8ab617e47b",
+  "description": "The frogs have spoken now it's time to crown the true CTO.",
+  "image": "https://raw.githubusercontent.com/devmustee/KissedFrog-logo/master/kissedfrog-logo.png",
+  "name": "Kissed Frog",
+  "social": [
+   "https://t.me/KissedFrogCTO   ",
+   "https://x.com/KissedFrogOG"
+  ],
+  "symbol": "$Frog",
+  "websites": [
+   "kissedfrog.xyz"
+  ]
  },
  {
   "address": "0:a9d576a8270787d5849330129dc9fcb959d3ee4447d275d9eebe7f4cbaf86b8d",
@@ -9001,6 +9118,20 @@
   ]
  },
  {
+  "address": "0:5b9e408dac67759602c34d9f8cc47149592ae4274c4bc368258b39af4fe362eb",
+  "description": "Stellar Rocket ($SROCKET) \u2014 meme token on TON inspired by the first-ever Telegram Gift.\nFair launched on GasPump, now live on DeDust.\n",
+  "image": "https://tokens.gas111.com/images/9342151ee7b5410089ca8e68c99fe5be.png",
+  "name": "Stellar Rocket",
+  "social": [
+   "https://x.com/StellarRockTon",
+   "https://t.me/srocket_community"
+  ],
+  "symbol": "SROCKET",
+  "websites": [
+   "https://dexscreener.com/ton/EQBbnkCNrGd1lgLDTZ-MxHFJWSrkJ0xLw2glizmvT-Ni65uX"
+  ]
+ },
+ {
   "address": "0:aa0ba121449feda569e02b12fa755d24e834a7454aecf4649590b6df742aac8f",
   "name": "Staked TON",
   "symbol": "STAKED"
@@ -9267,6 +9398,16 @@
   "websites": [
    "https://dazzling-squirrel-5f36b8.netlify.app/"
   ]
+ },
+ {
+  "address": "0:60e7b1c32c577ddb496a7cf4d7bc630434b0f6a129adada4f744379f89c8bcc7",
+  "description": "The dog we all know, now in a Russian ushanka. Rumor has it it's the Russian Wif... the rest is in the chat. The Shapka stays on.",
+  "image": "https://i.ibb.co/NMDx1xs/shapka.jpg",
+  "name": "Dog Wif Shapka",
+  "social": [
+   "https://t.me/shapka"
+  ],
+  "symbol": "Shapka"
  },
  {
   "address": "0:8bd89165b43561d6653a08b73b2afcc60fb0e6a701d61e4a24fc49ea4256b271",
@@ -11856,6 +11997,11 @@
   "symbol": "MCDx"
  },
  {
+  "address": "0:b8ccc2ac7805e36fe46ed82c004f468f2e0810a6482f861cd2e9aeec02278282",
+  "name": "Medline xStock",
+  "symbol": "MDLNx"
+ },
+ {
   "address": "0:acd8c76784a1e94e3baf9a249bf47d45a9d42d775b28e8007558c32bf77deadd",
   "name": "Medtronic xStock",
   "symbol": "MDTx"
@@ -12763,6 +12909,11 @@
   "symbol": "$TWIF"
  },
  {
+  "address": "0:3a9646acd9cfb6235585d6802c6731e0b42e3ffb67ffd3e3976e1be1fdcf4afe",
+  "name": "1 Gram And A Dream ",
+  "symbol": "1GRAM"
+ },
+ {
   "address": "0:7ae20d583482ea98f15d8c6d7fbb15aa0843f4558d78d58da93f42f560305d4c",
   "name": "1PLAYER TOKEN",
   "symbol": "1PTON"
@@ -13548,6 +13699,11 @@
   "symbol": "GM"
  },
  {
+  "address": "0:3af574125db07acd7bf7ea64c56a26b30814ae2e3ff34fab47e389baa21be31a",
+  "name": "Gram Morning",
+  "symbol": "GM"
+ },
+ {
   "address": "0:f495a8a4d0580757c68d7d185e6e2f060c6daba43c8a1977a6d0c05fc9afc4c3",
   "name": "GoMining",
   "symbol": "GOMINING"
@@ -13568,6 +13724,16 @@
   "symbol": "GOY"
  },
  {
+  "address": "0:3a6fda7720bc0b91c2a23ab6be05ed578d946d41613930f0698d92edb8647195",
+  "name": "Official Gram mascot",
+  "symbol": "GRAMIO"
+ },
+ {
+  "address": "0:3a08e807b3c76bf4497d5ad85d6d7a4af2da07c2463ce35419de3b71b39f5b7b",
+  "name": "GRAM SEASON",
+  "symbol": "GRAMSEASON"
+ },
+ {
   "address": "0:44e80f4f7fb0c670e5639f3a11fe41288b4b86812051553e0632c6c4a88a1309",
   "name": "GRAND",
   "symbol": "GRAND"
@@ -13576,6 +13742,11 @@
   "address": "0:714b940b57df65eeacc6129133d795a79f2eae088c7a66fde7fc8aed22346036",
   "name": "Mr Greene",
   "symbol": "GREENE"
+ },
+ {
+  "address": "0:3a3fa3bf5c31f454d15e74266ea292fb7bc51d4aa1fd604702d9bc334a3b58ca",
+  "name": "Grem",
+  "symbol": "GREM"
  },
  {
   "address": "0:b8ef4f77a17e5785bd31ba4da50abd91852f2b8febee97ad6ee16d941f939198",
@@ -13728,6 +13899,11 @@
   "symbol": "KAKAXA"
  },
  {
+  "address": "0:aad527640c4d8fd555a76b63701033ad768a24967db935c20811bd3785b347c0",
+  "name": "Kissed Frogs",
+  "symbol": "KFROG"
+ },
+ {
   "address": "0:922cb550f2a76112a65429a88a53b17ab157e734f990e05b02a42a3ca25a3bf7",
   "name": "Kito",
   "symbol": "KITO"
@@ -13848,6 +14024,11 @@
   "symbol": "MANDER"
  },
  {
+  "address": "0:3aeb1b3d716995585583c129701b97bc052d7f25f6f67365625ad4b17b59ec7d",
+  "name": "Marg",
+  "symbol": "MARG"
+ },
+ {
   "address": "0:63130f9239ef325769086c65591abb0fa4b4da6a800e13cec219723671ae1777",
   "name": "Margaritis",
   "symbol": "MARGA"
@@ -13901,6 +14082,11 @@
   "address": "0:c03e00810c16fe1ec6046b8a280bbc6451c8e30059500e975862f3deabd0157c",
   "name": "MERO Mercury Coin",
   "symbol": "MERO"
+ },
+ {
+  "address": "0:3afca4dc64e4487af778cf0f462469a96962abcdd8b1a1df09d5f59f9b8afb63",
+  "name": "Make Gram Great Again",
+  "symbol": "MGGA"
  },
  {
   "address": "0:e14978fe762e96a3afff3ea779d5d1d91de97431079a7a09a10969beb64c30b5",
@@ -14098,11 +14284,6 @@
   "symbol": "PC"
  },
  {
-  "address": "0:4556e13b4584b3977e600a03fc2d4ff3a670529d8b16961f5da08c2c213d340c",
-  "name": "PD",
-  "symbol": "PD"
- },
- {
   "address": "0:a6f8acc9ea469c2bd961ae739a1d1f96d4a2469be1f8d796c482c234e085530c",
   "name": "PDF Miner Boost",
   "symbol": "PDFB"
@@ -14231,6 +14412,11 @@
   "address": "0:0e42d12497489edbe964b5aad1039b544bd3cbea4b9e028290737896d7e7ae9e",
   "name": "Premium",
   "symbol": "PREMIUM"
+ },
+ {
+  "address": "0:1b33f4181f765eb1f74f22e8c3e75132e17a06cb4e41b888819eaaf635d12039",
+  "name": "GRAM PRINTER",
+  "symbol": "PRINTGRAM"
  },
  {
   "address": "0:5524318594eac5dd60532de261d97392cbe71f5760746593265f58413514ceb3",
@@ -14611,11 +14797,6 @@
   "address": "0:2e5da12f367517237869a5e435c65eb1516b4518f2852e8433637a80e5496beb",
   "name": "Seahava token",
   "symbol": "SVV"
- },
- {
-  "address": "0:60e7b1c32c577ddb496a7cf4d7bc630434b0f6a129adada4f744379f89c8bcc7",
-  "name": "Dog Wif Shapka",
-  "symbol": "Shapka"
  },
  {
   "address": "0:b6e336e6c8e34cfa6dc37820984290d18a29c68cebb67021debf0505196bdda2",
@@ -17552,6 +17733,25 @@
   ]
  },
  {
+  "address": "0:12575224e329ddc73d961401cf77bef7698088ba9909d795da400b85b09223cb",
+  "description": "These jettons confirm ownership of Utya Strategy staked on JVault.xyz.\nStaking pool link: https://jvault.xyz/staking/v2/stake/USTR-UTYA",
+  "image": "https://jvault.xyz/media/staking_v2/images/mainnet_USTR-UTYA.webp",
+  "name": "USTR staked on JVault.xyz",
+  "social": [
+   "https://t.me/jvault",
+   "https://t.me/jvault_ru",
+   "https://t.me/jvault_notifications"
+  ],
+  "symbol": "st-USTR-7D",
+  "websites": [
+   "https://jvault.xyz",
+   "https://t.me/jvaultbot",
+   "https://t.me/utya_strategy",
+   "https://utya-strategy.com",
+   "https://x.com/utya_strategy"
+  ]
+ },
+ {
   "address": "0:d72c1cddb566f8ef30b2ffe4e75404836bb93100feff03a1bf506b7b95011b18",
   "decimals": 9,
   "description": "Kasongo Coin is the ultimate underdog meme token, inspired by a fearless warthog who defies the odds and takes on the jungle. Kasongo is for the people.",
@@ -17867,6 +18067,31 @@
   "address": "0:671963027f7f85659ab55b821671688601cdcf1ee674fc7fbbb1a776a18d34a3",
   "name": "Proxy TON",
   "symbol": "pTON"
+ },
+ {
+  "address": "0:4556e13b4584b3977e600a03fc2d4ff3a670529d8b16961f5da08c2c213d340c",
+  "description": "$pd \u2014 inspired by Pavel Durov\u2019s legacy and the Telegram ecosystem. 100+ kids lore",
+  "image": "https://i.ibb.co/yvpBFTd/pdlogo.jpg",
+  "name": "pd",
+  "social": [
+   "https://x.com/pdton__",
+   "https://t.me/pd_communitychat"
+  ],
+  "symbol": "pd",
+  "websites": [
+   "https://durov-cum.com/"
+  ]
+ },
+ {
+  "address": "0:4ac96ddfefd0cb82579e0f6c31f5b9722850b9db928a5c83e5cd57ff13061de4",
+  "description": "Did you know that Durov is better than Egor Zhgun? Durov created TG Stickers <\u041f\u0401\u041d\u042f> - proof t.me/durovleaks/1187 And it's still not a million market cap?",
+  "image": "https://img.stonks.cash/9a700920-bbc9-4a5c-89fa-fb66a2e26d2d.png",
+  "name": "\u041f\u0451\u043d\u044f",
+  "social": [
+   "https://t.me/pyonyaOG",
+   "https://x.com/pyonyaOG"
+  ],
+  "symbol": "\u041f\u0451\u043d\u044f"
  },
  {
   "address": "0:885d09fde3444d70e93a1b34a8ad14a203d5990bdc54cfeea5ca197a029ea76b",
@@ -18403,6 +18628,20 @@
   "symbol": "\u0414\u0420\u0423\u041d",
   "websites": [
    "https://drun.live/"
+  ]
+ },
+ {
+  "address": "0:d6881fce4e61842a5e7efa8c907f7acece1ca794e01da1d951ce87815d6149f2",
+  "description": "Chinese meme coin inspired by Pavel Durov on TON. Community-driven and powered by memes.",
+  "image": "https://tokens.gas111.com/images/f7579668943a4ca8abaae76ded317359.jpeg",
+  "name": "\u675c\u7f57\u592b",
+  "social": [
+   "https://t.me/chinadurovsi",
+   "https://x.com/durovasian_meme"
+  ],
+  "symbol": "DUROV",
+  "websites": [
+   "https://chinesedurov.live"
   ]
  },
  {
