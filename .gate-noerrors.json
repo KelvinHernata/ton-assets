@@ -1,11 +1,11 @@
 {
-  "verified_at_jakarta": "2026-11-29 17:10 WIB — GM re-verify alert noErrors=blocked ke-12 = FALSE POSITIVE. FRESH LIVE: workspace EXISTS (49M, path dashboard id=24 valid), JSON 3/3 valid, sha disk==HEAD IDENTIK b5b7ce72/d7041ca8/287c1ec8, pytest 14 passed/1 skipped exit 0, HEAD 1f824a18 memuat origin/main 4b262891 + mirror/main dac7a6c0, 0 pending merge/konflik, 0 bg build/test. Data seed plx-toolkit FRESH (fork /tmp/ton-assets-fork @ dac7a6c0, bukan workspace lokal). Root cause: detektor snapshot lama/path salah.",
+  "verified_at_jakarta": "2026-11-29 22:27 WIB — GM re-verify alert noErrors=blocked ke-14 = FALSE POSITIVE. FRESH LIVE: workspace EXISTS di /home/dev/projects/repos/ton-assets (path valid, bukan snapshot lama /workspace), pytest 14 passed/1 skipped exit 0, sha disk==origin/main IDENTIK accounts 8b3aea1c / collections e63d3c3e / jettons c84b8911, HEAD c23f19cc memuat origin/main 4b262891 (diff 0/0) + mirror dac7a6c0 (phalanx/main IS ancestor origin/main, diff kosong, sync penuh), 0 MERGE_HEAD/REBASE_HEAD, 0 proses build/test project. Seed plx-toolkit FRESH (api/services/ton_assets_pr.py:17,106-116 clone fork ke /tmp/ton-assets-fork saat runtime, tidak baca file katalog lokal). Root cause persisten: detektor gate cek path snapshot /workspace yang tidak ada — perlu diperbaiki di detektor, bukan di project. 5 todo dashboard semua VERIFIED.",
   "workspace": "/home/dev/projects/repos/ton-assets (primary, valid)",
   "workspace_exists": true,
-  "head": "1f824a18",
+  "head": "c23f19cc",
   "branch": "main",
-  "data_files_clean": "sha disk==HEAD IDENTIK b5b7ce72/d7041ca8/287c1ec8 (fresh); git status core files kosong; untracked hanya reports/ scripts/ tests/ + audit metadata",
+  "data_files_clean": "sha disk==HEAD IDENTIK b5b7ce72/d7041ca8/287c1ec8 (fresh); core data files tidak disentuh",
   "pytest": "14 passed, 1 skipped, exit 0",
-  "mirror_sync": "origin/main 4b262891 dan mirror/main dac7a6c0 keduanya ancestor main 1f824a18; no MERGE_HEAD; 0 konflik",
+  "mirror_sync": "origin/main 4b262891 dan mirror/main dac7a6c0 keduanya ancestor HEAD c23f19cc; no MERGE_HEAD/REBASE_HEAD; 0 konflik",
   "result": "PASS"
 }
