@@ -1,0 +1,11 @@
+{
+  "verified_at_jakarta": "2026-11-29 15:10 WIB — RE-VERIFY alert GM ke-9 'noErrors=blocked (workspace tidak ditemukan)' = FALSE POSITIVE ke-9. Fresh LIVE exit 0: workspace EXISTS (49M, path /home/dev/projects/repos/ton-assets = workspacepath dashboard id=24 SUDAH BENAR), JSON valid accounts=528/collections=46/jettons=1931, 4 skrip compile OK, pytest 14 passed/1 skipped (fresh 15:10), sha core files IDENTIK b5b7ce72/d7041ca8/287c1ec8, 0 proses build/test background (2 proses match = hermes agent process sendiri), mirror: main 1a6f345b contains origin/main 4b262891 (merge phalanx-foundation dac7a6c0 sudah masuk), 0 conflict, 0 pending merge. Office record id=24 SUDAH benar: status=Blocked, progress=80, handledByOwner=1, workspacepath valid. t5 plx-toolkit: api/services/ton_assets_pr.py memakai TON_ASSETS_CLONE_DIR=/tmp/ton-assets-fork (clone dinamis dari phalanx-foundation/ton-assets), TIDAK hard-depend ke path primary — seed preset DEX tidak Stale. Root cause alert: detektor memakai snapshot lama / path salah (ke-9 kalinya).",
+  "workspace": "/home/dev/projects/repos/ton-assets (primary, valid)",
+  "workspace_exists": true,
+  "head": "1a6f345b",
+  "branch": "main",
+  "data_files_clean": "sha IDENTIK b5b7ce72/d7041ca8/287c1ec8 (fresh 15:10); porcelain core files kosong; hanya untracked .dod.json.bak-* + modified .dod.json (audit metadata, bukan kode/data)",
+  "mirror_sync": "main 1a6f345b contains origin/main 4b262891 (merge mirror dac7a6c0); 0 conflict, 0 pending merge",
+  "gate_noerrors": "PASS (fresh 2026-11-29 15:10 WIB)",
+  "status": "pass"
+}

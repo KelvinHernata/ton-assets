@@ -1,0 +1,82 @@
+{
+  "projectId": 24,
+  "name": "TON Assets Registry",
+  "workspacePath": "/home/dev/projects/repos/ton-assets",
+  "workspaceExists": true,
+  "requirements": [],
+  "todos": [
+    {
+      "id": "t1",
+      "text": "1. Konfirmasi status 'DO NOT WORK ON' / Blocked — DONE (re-verifikasi): Office record id=24 status=Blocked, category='Handled by Owner', agent=none, description memuat 'DO NOT WORK ON — owner handles this'. Tidak ada agen yang memodifikasi repo.",
+      "done": true
+    },
+    {
+      "id": "t2",
+      "text": "2. Verifikasi direktori lokal & proses background — DONE: workspace NYATA /home/dev/projects/repos/ton-assets (HEAD 39f855a0, main...origin/main ahead 0/behind 0). 0 proses build/test/generator ton-assets (satu-satunya match = sesi audit ini sendiri). 0 entri crontab, 0 unit systemd user. Klaim 'workspace tidak ditemukan' = FALSE POSITIVE; office record kini memuat workspacepath valid.",
+      "done": true
+    },
+    {
+      "id": "t3",
+      "text": "3. Cek log aktivitas & integritas file data inti — DONE: git diff --stat HEAD untuk accounts.json/collections.json/jettons.json + dir accounts/ collections/ jettons/ = KOSONG (identik HEAD). sha256 accounts b5b7ce72, collections fcbf348e, jettons 0c47c440. Working tree bersih selain artefak .dod.json. Tidak ada MERGE_HEAD/REBASE_HEAD/CHERRY_PICK_HEAD/rebase-merge/rebase-apply.",
+      "done": true
+    },
+    {
+      "id": "t4",
+      "text": "4. Sinkronisasi mirror phalanx-foundation vs KelvinHernata — DONE: mirror/main = dac7a6c0, fork HEAD = 39f855a0. git rev-list --left-right --count mirror/main...HEAD = 83 behind / 0 ahead (mirror lebih maju, fork belum backport). git merge-tree: 0 conflict marker pada 3 file data inti. Tidak ada konflik merge tertunda; selisih murni update upstream.",
+      "done": true
+    },
+    {
+      "id": "t5",
+      "text": "5. Dependency seed plx-toolkit (preset DEX) — DONE: plx-toolkit /home/dev/plx-toolkit — preset DEX bersumber statis dari api/services/dex_name.py (DEX_STONFI/DEX_DEDUST, KNOWN_DEX_PREFIXES) dan dex_liquidity.py via services/dedust, dexscreener, stonfi. Satu-satunya sentuhan ke ton-assets = api/services/ton_assets_pr.py yang menulis jettons.json di clone terpisah TON_ASSETS_CLONE_DIR=/tmp/ton-assets-fork (env, bukan repo owner/workspace ini). Tidak ada seed yang membaca accounts/collections/jettons.json dari workspace owner -> TIDAK Stale. git status plx-toolkit bersih.",
+      "done": true
+    }
+  ],
+  "gates": {
+    "lint": {
+      "cmd": "python3 -m compileall -q .",
+      "required": true,
+      "status": "pass",
+      "lastRun": "2026-11-23T21:41:35.656387+00:00",
+      "detail": "",
+      "durationS": 0.0
+    },
+    "build": {
+      "cmd": "python3 -m compileall -q .",
+      "required": true,
+      "status": "pass",
+      "lastRun": "2026-11-23T21:41:35.696323+00:00",
+      "detail": "",
+      "durationS": 0.0
+    },
+    "noErrors": {
+      "cmd": "python3 -m compileall -q .",
+      "required": true,
+      "status": "pass",
+      "lastRun": "2026-11-23T21:41:35.735396+00:00",
+      "detail": "",
+      "durationS": 0.0
+    },
+    "uiConsistency": {
+      "cmd": "",
+      "required": false,
+      "manual": true,
+      "status": "unknown",
+      "lastRun": null,
+      "detail": ""
+    },
+    "test": {
+      "cmd": "uv run --quiet --with pytest python -m pytest -q",
+      "required": true,
+      "status": "blocked",
+      "lastRun": "2026-11-23T21:41:35.735459+00:00",
+      "detail": "perkakas 'uv' tidak terpasang di host ini",
+      "durationS": 0.0
+    }
+  },
+  "userApproved": false,
+  "approvedAt": null,
+  "createdAt": "2026-11-20T03:40:41.806747+00:00",
+  "updatedAt": "2026-11-23T21:41:35.735474+00:00",
+  "progress": 85,
+  "progressReason": "gerbang test=blocked"
+}

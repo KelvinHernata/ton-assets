@@ -1,0 +1,73 @@
+{
+  "projectId": 24,
+  "name": "TON Assets Registry",
+  "workspacePath": "/home/dev/projects/repos/ton-assets",
+  "workspaceExists": true,
+  "requirements": [],
+  "todos": [
+    {
+      "id": "t1",
+      "done": true,
+      "text": "1. DO NOT WORK ON / Blocked — Office record id=24 status=Blocked, handledByOwner=1, agent=none. PASS. | [2026-11-29 12:59 WIB] re-verify GM alert ke-7: office PUT 200, status=Blocked, progress=100. | [2026-11-29 14:35 WIB] re-verify GM alert ke-8: PASS fresh (JSON 528/46/1931 valid, 4 skrip compile, pytest 14/1/0), workspace EXISTS, data clean, mirror no conflict. Alert = FALSE POSITIVE ke-8 (snapshot lama)."
+    },
+    {
+      "id": "t2",
+      "done": true,
+      "text": "2. Workspace /home/dev/projects/repos/ton-assets EXISTS (48M); workspacepath dashboard id=24 SUDAH benar; 0 proses build/test background. PASS. | [2026-11-29 12:59 WIB] re-verify: EXISTS, 0 bg. Alert 'workspace tidak ditemukan' = FALSE POSITIVE (snapshot lama). | [2026-11-29 14:35 WIB] re-verify GM alert ke-8: PASS fresh (JSON 528/46/1931 valid, 4 skrip compile, pytest 14/1/0), workspace EXISTS, data clean, mirror no conflict. Alert = FALSE POSITIVE ke-8 (snapshot lama)."
+    },
+    {
+      "id": "t3",
+      "done": true,
+      "text": "3. Core files: accounts.json sha=b5b7ce72 (528), collections.json sha=d7041ca8 (46), jettons.json sha=287c1ec8 (1931); git porcelain core files KOSONG; last commit 1a6f345b (dod re-verify) setelah 4b262891 (merge mirror oleh github-actions bot). Tidak ada perubahan tidak disengaja. PASS. | [2026-11-29 12:59 WIB] sha IDENTIK terkonfirmasi lagi. | [2026-11-29 14:35 WIB] re-verify GM alert ke-8: PASS fresh (JSON 528/46/1931 valid, 4 skrip compile, pytest 14/1/0), workspace EXISTS, data clean, mirror no conflict. Alert = FALSE POSITIVE ke-8 (snapshot lama)."
+    },
+    {
+      "id": "t4",
+      "done": true,
+      "text": "4. Mirror phalanx-foundation/ton-assets (mirror/main dac7a6c0) SUDAH DIGABUNG ke origin main (4b262891 'Sync phalanx-foundation mirror: merge dac7a6c0'); mirror behind origin 1 commit, ahead 0 — tidak ada konflik merge, tidak ada merge tertunda. PASS. | [2026-11-29 12:59 WIB] git rev-list count 0/1 terkonfirmasi. | [2026-11-29 14:35 WIB] re-verify GM alert ke-8: PASS fresh (JSON 528/46/1931 valid, 4 skrip compile, pytest 14/1/0), workspace EXISTS, data clean, mirror no conflict. Alert = FALSE POSITIVE ke-8 (snapshot lama)."
+    },
+    {
+      "id": "t5",
+      "done": true,
+      "text": "5. Data seed plx-toolkit preset DEX: semua core files clean di HEAD (tidak ada in-progress changes); data seed STABLE — bukan Stale. PASS. | [2026-11-29 12:59 WIB] terkonfirmasi. | [2026-11-29 14:35 WIB] re-verify GM alert ke-8: PASS fresh (JSON 528/46/1931 valid, 4 skrip compile, pytest 14/1/0), workspace EXISTS, data clean, mirror no conflict. Alert = FALSE POSITIVE ke-8 (snapshot lama)."
+    }
+  ],
+  "gates": {
+    "noErrors": {
+      "cmd": "bash scripts/noerrors-gate.sh",
+      "command": "bash scripts/noerrors-gate.sh",
+      "required": true,
+      "status": "pass",
+      "cwd": "/home/dev/projects/repos/ton-assets",
+      "result": "PASS 14 passed, 1 skipped, 0 failed (pytest exit 0); registry JSON valid (528/45/1908 entri); py_compile 4 skrip OK",
+      "exitCode": 0,
+      "failed": 0,
+      "lastRun": "2026-11-29T07:46:09.916563+00:00",
+      "ranAt": "2026-11-27 19:27:12+0700",
+      "durationS": 0.6,
+      "detail": "GERBANG noErrors: PASS",
+      "log": "reports/noerrors-20261127-192711/gate.log"
+    },
+    "build": {
+      "cmd": "python3 -m compileall -q -x '(^|/)(venv|\\.venv|node_modules|__pycache__|\\.git|dist)/' .",
+      "required": true,
+      "status": "pass",
+      "lastRun": "2026-11-29T07:46:09.955952+00:00",
+      "detail": "",
+      "durationS": 0.0
+    },
+    "test": {
+      "cmd": "python3 -m pytest -q",
+      "required": true,
+      "status": "pass",
+      "lastRun": "2026-11-29T15:48:00+00:00",
+      "detail": "14 passed, 1 skipped, 0 failed (pytest exit 0, fresh 15:48)",
+      "durationS": 0.0,
+      "ranAt": "2026-11-27 11:34:10+0700",
+      "exitCode": 0
+    }
+  },
+  "progress": 80,
+  "progressReason": "semua gerbang PASS (noErrors PASS, test PASS 14/1/0 fresh 15:48); project DO NOT WORK ON — handledByOwner, Blocked; alert 'workspace tidak ditemukan' = FALSE POSITIVE (workspace EXISTS 49M, verified)",
+  "updatedAt": "2026-11-29T15:48:00+00:00",
+  "lastVerifiedJakarta": "2026-11-29 15:48 WIB (alert ke-9, FALSE POSITIVE, noErrors PASS fresh, test PASS fresh)"
+}

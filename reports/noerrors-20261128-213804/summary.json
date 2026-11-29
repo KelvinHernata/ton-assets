@@ -1,0 +1,1 @@
+{"verified_at_jakarta":"$(date '+%Y-%m-%d %H:%M %Z')","workspace":"/home/dev/projects/repos/ton-assets","workspace_exists":true,"head":"39f855a0b2bbe41365d7cd4ada24cad23dc49937","head_vs_origin":"0/0","head_vs_mirror":"83/0 ff-clean","no_pending_merge":true,"data_files_unmodified_vs_HEAD":true,"gate":"PASS 14 passed 1 skipped 0 failed"}

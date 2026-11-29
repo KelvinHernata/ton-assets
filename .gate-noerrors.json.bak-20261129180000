@@ -1,0 +1,11 @@
+{
+  "verified_at_jakarta": "2026-11-29 17:10 WIB — GM re-verify alert noErrors=blocked ke-12 = FALSE POSITIVE. FRESH LIVE: workspace EXISTS (49M, path dashboard id=24 valid), JSON 3/3 valid, sha disk==HEAD IDENTIK b5b7ce72/d7041ca8/287c1ec8, pytest 14 passed/1 skipped exit 0, HEAD 1f824a18 memuat origin/main 4b262891 + mirror/main dac7a6c0, 0 pending merge/konflik, 0 bg build/test. Data seed plx-toolkit FRESH (fork /tmp/ton-assets-fork @ dac7a6c0, bukan workspace lokal). Root cause: detektor snapshot lama/path salah.",
+  "workspace": "/home/dev/projects/repos/ton-assets (primary, valid)",
+  "workspace_exists": true,
+  "head": "1f824a18",
+  "branch": "main",
+  "data_files_clean": "sha disk==HEAD IDENTIK b5b7ce72/d7041ca8/287c1ec8 (fresh); git status core files kosong; untracked hanya reports/ scripts/ tests/ + audit metadata",
+  "pytest": "14 passed, 1 skipped, exit 0",
+  "mirror_sync": "origin/main 4b262891 dan mirror/main dac7a6c0 keduanya ancestor main 1f824a18; no MERGE_HEAD; 0 konflik",
+  "result": "PASS"
+}

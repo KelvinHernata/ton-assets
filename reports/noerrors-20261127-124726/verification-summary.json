@@ -1,0 +1,57 @@
+{
+  "verified_at_jakarta": "2026-11-27 12:52 WIB",
+  "project": 24,
+  "alert": "gerbang noErrors=blocked (workspace tidak ditemukan) — FALSE POSITIVE terkonfirmasi",
+  "root_cause": "gate membaca workspace lama /home/dev/projects/ton-assets yang sudah TIDAK ADA; workspace kanonik saat ini /home/dev/projects/repos/ton-assets (ada, git aktif)",
+  "workspace_kanonik": {
+    "path": "/home/dev/projects/repos/ton-assets",
+    "exists": true,
+    "head": "39f855a0 2026-06-02 Regenerate json and Readme",
+    "remotes": [
+      "origin=KelvinHernata/ton-assets",
+      "mirror=phalanx-foundation/ton-assets",
+      "upstream=tonkeeper/ton-assets"
+    ],
+    "worktree_clean_data_files": true,
+    "untracked_only": [
+      ".dod.json",
+      ".gate-noerrors.json",
+      "reports/",
+      "scripts/",
+      "tests/"
+    ]
+  },
+  "workspace_lama": {
+    "path": "/home/dev/projects/ton-assets",
+    "exists": false,
+    "note": "hilang; inilah penyebab alert 'workspace tidak ditemukan'"
+  },
+  "mirror_copy": {
+    "path": "/tmp/pfwork/ton-assets",
+    "head": "dac7a6c0 2026-06-09",
+    "remote": "phalanx-foundation/ton-assets",
+    "status": "clean, 0/0 vs origin/main"
+  },
+  "todo_1_do_not_work_on": "DONE — project status=Blocked, category='Handled by Owner', agent=none, githubintegration=1. Owner yang memegang repo.",
+  "todo_2_workspace_and_processes": "DONE — workspace kanonik ADA; path lama tidak ada; 0 proses build/test/generator di background (pgrep bersih).",
+  "todo_3_log_data_files": "DONE — accounts.json/collections.json/jettons.json identik dengan commit (git status porcelains kosong, diff HEAD kosong). Commit terakhir menyentuh data: dac7a6c0 (bot, 2026-06-09) & 39f855a0 (bot, 2026-06-02). Tidak ada perubahan tak sengaja.",
+  "todo_4_mirror_sync": {
+    "verdict": "DIVERGEN NORMAL, TANPA KONFLIK",
+    "merge_base": "dac7a6c0 (2026-06-09) — merge-base justru HEAD mirror",
+    "mirror_only": 9,
+    "owner_only": 10401,
+    "conflict_markers_in_merge_tree": 0,
+    "note": "Mirror meneruskan lineage tonkeeper (10401 commit owner-side lebih banyak); diverge karena owner branch di-rebase/tidak memuat seluruh upstream. Tidak ada pending merge (MERGE_HEAD/REBASE_HEAD kosong)."
+  },
+  "todo_5_plx_seed": {
+    "verdict": "FRESH (tidak stale)",
+    "evidence": "dexes.py mengambil preset DEX dari API live (api.ston.fi, megaton.fi, assets.dedust.io, api.backed.fi); generator.py hanya MENULIS jettons/accounts/collections.json, tidak membaca file owner. Clone kerja di /tmp terpisah."
+  },
+  "gate_noerrors": {
+    "status": "PASS",
+    "command": "bash scripts/noerrors-gate.sh",
+    "exit_code": 0,
+    "detail": "JSON valid (accounts 528, collections 45, jettons 1908) | kompilasi 4 skrip tool OK | pytest 14 passed, 1 skipped, 0 failed",
+    "log": "/home/dev/projects/repos/ton-assets/reports/noerrors-20261127-124726/gate.log"
+  }
+}

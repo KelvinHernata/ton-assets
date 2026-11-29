@@ -1,0 +1,82 @@
+{
+  "projectId": 24,
+  "name": "TON Assets Registry",
+  "workspacePath": "/home/dev/projects/repos/ton-assets",
+  "workspaceExists": true,
+  "requirements": [],
+  "todos": [
+    {
+      "id": "t1",
+      "text": "1. Konfirmasi status 'DO NOT WORK ON' / Blocked — DONE: project id=24 status=Blocked, category='Handled by Owner', agent=none, handledByOwner=1. Tidak ada agen yang boleh memodifikasi kode/data repo ini.",
+      "done": true
+    },
+    {
+      "id": "t2",
+      "text": "2. Verifikasi direktori lokal & proses build/test background — DONE: workspace NYATA di /home/dev/projects/repos/ton-assets (960 file, HEAD 39f855a0, clean). 0 proses build/test/generator ton-assets berjalan; 0 entri cron ton-assets. Klaim gate 'workspace tidak ditemukan' = FALSE POSITIVE (record Office kehilangan workspacePath).",
+      "done": true
+    },
+    {
+      "id": "t3",
+      "text": "3. Cek log aktivitas & integritas 3 file data — DONE: git status --porcelain bersih (hanya .dod.json artifact kontrak). accounts.json sha256 b5b7ce72, collections.json fcbf348e, jettons.json 0c47c440 byte-identik HEAD vs origin/main. Tidak ada perubahan tak disengaja; tidak ada MERGE_HEAD/rebase tertunda.",
+      "done": true
+    },
+    {
+      "id": "t4",
+      "text": "4. Sinkronisasi mirror phalanx-foundation/ton-assets vs KelvinHernata/ton-assets — DONE: fork HEAD 39f855a0 = origin/main (ahead 0/behind 0). Mirror main = dac7a6c0 lebih maju (22 file, +448/-18: 12 jetton yaml baru, collections/grouche_rewards, jettons.json +261 baris). git merge-tree: 0 conflict marker. Selisih = update bot mirror belum di-backport ke fork, BUKAN konflik.",
+      "done": true
+    },
+    {
+      "id": "t5",
+      "text": "5. Dependency seed plx-toolkit (preset DEX) — DONE: plx-toolkit TIDAK membaca accounts/collections/jettons.json (hanya dexes.py deklarasi DEX statis); service api/services/ton_assets_pr.py hanya membuat/meng-update jettons.json di clone fork saat deploy token. Tidak ada dependency seed yang terpengaruh → TIDAK perlu ditandai Stale.",
+      "done": true
+    }
+  ],
+  "gates": {
+    "lint": {
+      "cmd": "python3 -m compileall -q .",
+      "required": true,
+      "status": "pass",
+      "lastRun": "2026-11-23T09:41:55.083728+00:00",
+      "detail": "",
+      "durationS": 0.0
+    },
+    "build": {
+      "cmd": "python3 -m compileall -q .",
+      "required": true,
+      "status": "pass",
+      "lastRun": "2026-11-23T09:41:55.123483+00:00",
+      "detail": "",
+      "durationS": 0.0
+    },
+    "noErrors": {
+      "cmd": "python3 -m compileall -q .",
+      "required": true,
+      "status": "pass",
+      "lastRun": "2026-11-23T09:41:55.162690+00:00",
+      "detail": "",
+      "durationS": 0.0
+    },
+    "uiConsistency": {
+      "cmd": "",
+      "required": false,
+      "manual": true,
+      "status": "unknown",
+      "lastRun": null,
+      "detail": ""
+    },
+    "test": {
+      "cmd": "python3 -m pytest -q",
+      "required": true,
+      "status": "fail",
+      "lastRun": "2026-11-23T09:41:55.174957+00:00",
+      "detail": "/usr/bin/python3: No module named pytest",
+      "durationS": 0.0
+    }
+  },
+  "userApproved": false,
+  "approvedAt": null,
+  "createdAt": "2026-11-20T03:40:41.806747+00:00",
+  "updatedAt": "2026-11-23T09:41:55.174981+00:00",
+  "progress": 85,
+  "progressReason": "gerbang test=fail"
+}

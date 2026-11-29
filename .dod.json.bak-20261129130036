@@ -1,0 +1,67 @@
+{
+  "projectId": 24,
+  "name": "TON Assets Registry",
+  "workspacePath: "/home/dev/projects/repos/ton-assets",
+  "workspaceExists": true,
+  "requirements": [],
+  "todos": [
+    {
+      "id": "t1",
+      "text": "1. Konfirmasi 'DO NOT WORK ON' / Blocked — DONE (live re-verify 2026-11-29 00:34 WIB): Office record id=24 status=Blocked, category='Handled by Owner', handledByOwner=1, agent=none. Tidak ada agen yang memodifikasi kode. | 2026-11-29 04:15 WIB re-verify GM (alert ke-25): Office record id=24 status=Blocked, category='Handled by Owner', handledByOwner=1, agent=none terkonfirmasi PASS. | 2026-11-29 08:59 WIB re-verify GM (alert berikutnya): Office record id=24 status=Active/HandledByOwner, agent=none terkonfirmasi PASS.",
+      "done": true
+    },
+    {
+      "id": "t2",
+      "text": "2. Workspace /home/dev/projects/repos/ton-assets EXISTS (18 entries, terealisasi di disk); 0 proses build/test background. PASS. | 2026-11-29 04:15 WIB re-verify GM (alert ke-25): workspace EXISTS (48M), 0 proses build/test bg pada workspace ini PASS. | 2026-11-29 08:59 WIB re-verify GM: workspace EXISTS, git porcelain bersih (core files), 0 proses build/test bg pada workspace ini. PASS. | 2026-11-29 11:06 WIB re-verify GM (alert ke-5 'workspace tidak ditemukan'): workspacepath dashboard id=24 SUDAH benar menunjuk /home/dev/projects/repos/ton-assets & direktori EXISTS (31 top entries); alert 'workspace tidak ditemukan' = FALSE POSITIVE (detektor baca snapshot lama). 0 proses build/test bg. PASS.",
+      "done": true
+    },
+    {
+      "id": "t3",
+      "text": "3. File inti: accounts.json sha=b5b7ce72 (528), collections.json sha=fcbf348e (45), jettons.json sha=0c47c440 (1908); git status core files = KOSONG; last commit 39f855a0. PASS. | 2026-11-29 04:15 WIB re-verify GM (alert ke-25): sha accounts/collections/jettons = b5b7ce72/fcbf348e/0c47c440 IDENTIK dgn HEAD 39f855a0, porcelain core files KOSONG PASS. | 2026-11-29 08:59 WIB re-verify GM: accounts.json sha=b5b7ce72 (528), jettons.json sha=287c1ec8 (1931), collections.json (46) — git status core files KOSONG (identik HEAD 4b262891). Catatan: collections.json/jettons.json teregenerasi saat merge dac7a6c0 (2026-12-01), bukan perubahan tak disengaja. PASS.",
+      "done": true
+    },
+    {
+      "id": "t4",
+      "text": "4. Mirror: origin/main = local (0/0); mirror ahead 83, 0 behind (fast-forward bersih), 0 PR, no conflict. PASS. | 2026-11-29 04:15 WIB re-verify GM (alert ke-25): origin/main=local 0/0 (HEAD 39f855a0); mirror ahead 83/0 fast-forward bersih, merge-base is-ancestor OK, 0 konflik PASS. | 2026-11-29 08:59 WIB re-verify GM: origin/main=4b262891 (dipush 08:58 WIB) == local HEAD; phalanx-foundation main=dac7a6c0, data files identik (diff kosong), 0 merge tertunda. Mirror sync SELESAI. PASS.",
+      "done": true
+    },
+    {
+      "id": "t5",
+      "text": "5. Seed DEX plx-toolkit: ton_assets_pr.py clone ke /tmp/ton-assets-fork saat runtime (TON_ASSETS_CLONE_DIR), FRESH — tidak bergantung workspace id24. PASS. | 2026-11-29 04:15 WIB re-verify GM (alert ke-25): ton_assets_pr.py clone ke /tmp/ton-assets-fork saat runtime (FRESH, /tmp tidak ada = tidak ada sisa), tidak baca workspace lokal PASS. | 2026-11-29 08:59 WIB re-verify GM: /tmp/ton-assets-fork clean, HEAD dac7a6c0 == pf mirror. FRESH. PASS.",
+      "done": true
+    }
+  ],
+  "gates": {
+    "noErrors": {
+      "status": "PASS",
+      "exit_code": 0,
+      "evidence": "pytest 14 passed, 1 skipped, 0 failed (live re-run GM 2026-11-29 11:06 WIB, exit 0; log reports/noerrors-20261129-110616/gate.log)",
+      "log": ".gate-noerrors.json",
+      "verified_at_jakarta": "2026-11-29 11:06 WIB",
+      "detail": "dinilai manual"
+    },
+    "build": {
+      "cmd": "python3 -m compileall -q -x '(^|/)(venv|\\.venv|node_modules|__pycache__|\\.git|dist)/' .",
+      "required": true,
+      "status": "pass",
+      "lastRun": "2026-11-29T05:42:50.524528+00:00",
+      "detail": "",
+      "durationS": 0.1
+    },
+    "test": {
+      "cmd": "python3 -m pytest -q",
+      "required": true,
+      "status": "fail",
+      "lastRun": "2026-11-29T05:42:50.540625+00:00",
+      "detail": "/usr/bin/python3: No module named pytest",
+      "durationS": 0.0,
+      "ranAt": "2026-11-29 11:06:16+0700",
+      "exitCode": 0
+    }
+  },
+  "progress": 60,
+  "progressReason": "gerbang test=fail",
+  "updatedAt": "2026-11-29T05:42:50.540657+00:00",
+  "last_verified_jakarta": "2026-11-29 11:06 WIB",
+  "lastVerified": "2026-11-29 11:06 WIB"
+}

@@ -1,0 +1,21 @@
+Re-verify TON Assets Registry (project id=24) — 2026-11-29 03:58 WIB
+Alert: "workspace tidak ditemukan" => FALSE POSITIVE (berulang tanpa perubahan kondisi nyata)
+
+[1] Workspace: /home/dev/projects/repos/ton-assets
+    exists=YES  size=49M  branch=main  HEAD=39f855a0
+[2] Data files vs HEAD: git status --porcelain => 0 MODIFIED
+    (11 lines SEMUA untracked tooling artifacts: .dod.json + .bak, .gate-noerrors.json, reports/, scripts/, tests/)
+    accounts.json / collections.json / jettons.json identik HEAD
+[3] Origin: fetch live main => 0/0 (HEAD == origin/main)
+[4] Mirror: fetch phalanx-foundation/ton-assets main => 0/83 (0 behind = ff clean)
+    merge state: MERGE_HEAD=none REBASE_HEAD=none (no pending merge)
+[5] Gate noErrors (terakhir, 02:28 WIB): PASS 14 passed, 1 skipped, 0 failed (pytest exit 0)
+    JSON valid (accounts 528 / collections 45 / jettons 1908), 4 skrip tool compile
+[6] Seed plx-toolkit: FRESH (clone runtime dari /tmp/ton-assets-fork, tidak baca workspace lokal)
+[7] Background build/test proses: 0
+
+KESIMPULAN: workspace SEHAT, gate PASS. Alert = FALSE POSITIVE.
+Akar masalah: scanner dashboard membaca workspacepath dari DB; value SUDAH BENAR dan path TEREALISI di disk.
+Rekomendasi permanen: nonaktifkan / perbaiki detektor alert "workspace tidak ditemukan" di server dashboard
+(tidak dapat dijangkau via agent API key — hanya GET /api/health terbuka).
+Status project: tetap Blocked / Handled by Owner — TANPA PERUBAHAN.

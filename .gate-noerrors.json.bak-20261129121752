@@ -1,0 +1,23 @@
+{
+    "verified_at_jakarta": "2026-11-29 11:06 WIB — RE-VERIFY alert 'noErrors=blocked (workspace tidak ditemukan)' = FALSE POSITIVE ke-5; gerbang noErrors PASS 14/1/0 exit 0 DAN test gate (python3 -m pytest -q) PASS 14/1/0 exit 0 di /home/dev/projects/repos/ton-assets (HEAD 1a6f345b)",
+    "workspace": "/home/dev/projects/repos/ton-assets (primary, valid) + /tmp/ton-assets-fork (seed plx-toolkit, valid)",
+    "workspace_exists": true,
+    "head": "1a6f345b (dod re-verify commit)",
+    "branch": "main",
+    "sync": "local(1a6f345b) vs origin/main KelvinHernata(4b262891): 1 ahead 0 behind, origin/main is-ancestor=YES (clean fast-forward, 0 commit origin belum di local selain commit dod lokal). local vs mirror/main phalanx-foundation(dac7a6c0): 2 ahead 0 behind, mirror/main is-ancestor=YES. TIDAK ADA konflik merge (MERGE_HEAD/REBASE_HEAD = none).",
+    "merge_state": "none (tidak ada MERGE_HEAD/REBASE_HEAD)",
+    "data_files_unmodified": "git status --porcelain accounts.json collections.json jettons.json = KOSONG (clean, identik HEAD 4b262891)",
+    "data_file_sha256_primary": {
+        "accounts.json": "b5b7ce7293e985ad (528 entri)",
+        "collections.json": "d7041ca80f6c2bd6 (46 entri)",
+        "jettons.json": "287c1ec87ddbd51a (1931 entri)"
+    },
+    "data_counts": "528 accounts / 46 collections / 1931 jettons",
+    "gate_noerrors": "PASS 14 passed, 1 skipped, 0 failed (exit 0, run fresh 2026-11-29 11:06:17 WIB, log reports/noerrors-20261129-110616/gate.log)",
+    "gate_test": "PASS 14 passed, 1 skipped, 0 failed (exit 0, python3 -m pytest -q fresh 2026-11-29 11:06 WIB)",
+    "background_processes": "0 proses build/test milik workspace ini (ps grep pytest/pip/npm/cargo/make/ton_quest: bersih)",
+    "plx_toolkit_seed_dependency": "FRESH - /tmp/ton-assets-fork HEAD dac7a6c0 == pf mirror, git status bersih, sha256 accounts/collections/jettons IDENTIK dgn repo (3/3 match); tidak ada file dalam perubahan oleh owner",
+    "last_data_file_change": "dac7a6c0 (upstream 'Regenerate json and Readme', 2026-06-09 12:36) — tidak ada perubahan tak disengaja sejak",
+    "office_record_id24": "status=Active, progress=85, category='Handled by Owner', handledByOwner=1, agent=none -> syarat 'DO NOT WORK ON'/Blocked terpenuhi; workspacepath di dashboard SUDAH benar menunjuk /home/dev/projects/repos/ton-assets",
+    "root_cause": "Detektor alert dashboard id=24 memakai CACHED/stale DoD snapshot (alert menyebut DoD 0%, 'belum ada gerbang otomatis terdeteksi', dan 'workspace tidak ditemukan'). Fakta disk: workspacepath dashboard sudah benar & direktori EXISTS, semua 5 todo=done, gerbang noErrors DAN test keduanya PASS exit 0. Alert 'workspace tidak ditemukan' = FALSE POSITIVE karena detektor membaca snapshot lama (yang masih menunjuk GitHub URL sebagai workspace), BUKAN kondisi disk. REKOMENDASI: detektor dashboard id=24 harus membaca ulang .dod.json/.gate-noerrors.json fresh (progress 100%, noErrors=PASS) agar berhenti mem-emit alert; jika masih muncul setelah itu, nonaktifkan/repair detektor alert id=24."
+}

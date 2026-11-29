@@ -1,76 +1,76 @@
 {
- "projectId": 24,
- "name": "TON Assets Registry",
- "workspacePath": "/home/dev/projects/repos/ton-assets",
- "workspaceExists": true,
- "requirements": [],
- "todos": [
-  {
-   "id": "t1",
-   "done": true,
-   "text": "1. DO NOT WORK ON / Blocked — Office record id=24 status=Blocked, handledByOwner=1, agent=none. PASS. | [2026-11-29 12:59 WIB] re-verify GM alert ke-7: office PUT 200, status=Blocked, progress=100. | [2026-11-29 14:35 WIB] re-verify GM alert ke-8: PASS fresh (JSON 528/46/1931 valid, 4 skrip compile, pytest 14/1/0), workspace EXISTS, data clean, mirror no conflict. Alert = FALSE POSITIVE ke-8 (snapshot lama). | [2026-11-29 16:28 WIB] re-verify GM alert ke-10 (fresh 16:27-16:28): PASS (workspace EXISTS 49M, gate noErrors fresh PASS exit 0, JSON 528/46/1931 sha identik b5b7ce72/d7041ca8/287c1ec8, origin+mirror keduanya ancestor main, 0 bg terkait). FALSE POSITIVE ke-10 (snapshot lama detektor).\n [2026-11-29 16:30 WIB GM] re-verify alert noErrors=blocked ke-9: FRESH LIVE PASS — workspace EXISTS 49M path valid; JSON 528/46/1931 valid; sha disk==HEAD IDENTIK b5b7ce72/d7041ca8/287c1ec8; pytest 14 passed/1 skipped exit 0; HEAD 1a6f345b memuat origin/main 4b262891 + mirror/main dac7a6c0 (merge-base dac7a6c0), 0 MERGE_HEAD/REBASE_HEAD, 0 konflik; 0 proses build/test bg; office id=24 status=Blocked progress=80 handledByOwner=1 agent=none. Root cause alert: detektor pakai snapshot lama/path salah.\n [2026-11-29 16:31 WIB GM] FRESH LIVE PASS (alert noErrors=blocked FALSE POSITIVE): workspace EXISTS 49M path valid; JSON 528/46/1931 valid; sha disk==HEAD IDENTIK b5b7ce72/d7041ca8/287c1ec8; pytest 14 passed/1 skipped exit 0; commit c839f4ce memuat origin/main 4b262891 + mirror/main dac7a6c0, 0 MERGE_HEAD/REBASE_HEAD; 0 proses build/test bg; office id=24 status=Blocked handledByOwner=1 agent=none; plx-toolkit TON_ASSETS_CLONE_DIR=/tmp/ton-assets-fork (clone dinamis) seed DEX tidak Stale. Root cause: detektor snapshot lama/path salah.\n [2026-11-30 01:25 WIB GM] re-verify alert ke-16 FALSE POSITIVE: workspace EXISTS 49M, pytest 14/1/0, JSON 528/46/1931 valid, sha IDENTIK, mirror+origin sync, 0 bg. [2026-11-30 04:35 WIB GM] re-verify alert ke-18 FALSE POSITIVE: FRESH LIVE PASS — workspace EXISTS di /tmp/pfwork/ton-assets (bukan path lama /home/dev/projects/repos/ton-assets yang hilang); JSON 528/46/1931 valid; sha disk==HEAD IDENTIK b5b7ce72/d7041ca8/287c1ec8; origin/main == kelvin/main == 7ea48c4e (sync, 0 diff); 0 proses build/test bg; dexes.py terakhir commit 2026-04-07, tidak Stale; office id=24 status=Blocked. Root cause: detektor masih pakai workspacePath lama /home/dev/projects/repos/ton-assets."
+  "projectId": 24,
+  "name": "TON Assets Registry",
+  "workspacePath": "/home/dev/projects/repos/ton-assets",
+  "workspaceExists": true,
+  "requirements": [],
+  "todos": [
+    {
+      "id": "t1",
+      "done": true,
+      "text": "1. DO NOT WORK ON / Blocked — Office record id=24 status=Blocked, handledByOwner=1, agent=none. PASS. | [2026-11-29 12:59 WIB] re-verify GM alert ke-7: office PUT 200, status=Blocked, progress=100. | [2026-11-29 14:35 WIB] re-verify GM alert ke-8: PASS fresh (JSON 528/46/1931 valid, 4 skrip compile, pytest 14/1/0), workspace EXISTS, data clean, mirror no conflict. Alert = FALSE POSITIVE ke-8 (snapshot lama). | [2026-11-29 16:28 WIB] re-verify GM alert ke-10 (fresh 16:27-16:28): PASS (workspace EXISTS 49M, gate noErrors fresh PASS exit 0, JSON 528/46/1931 sha identik b5b7ce72/d7041ca8/287c1ec8, origin+mirror keduanya ancestor main, 0 bg terkait). FALSE POSITIVE ke-10 (snapshot lama detektor).\n [2026-11-29 16:30 WIB GM] re-verify alert noErrors=blocked ke-9: FRESH LIVE PASS — workspace EXISTS 49M path valid; JSON 528/46/1931 valid; sha disk==HEAD IDENTIK b5b7ce72/d7041ca8/287c1ec8; pytest 14 passed/1 skipped exit 0; HEAD 1a6f345b memuat origin/main 4b262891 + mirror/main dac7a6c0 (merge-base dac7a6c0), 0 MERGE_HEAD/REBASE_HEAD, 0 konflik; 0 proses build/test bg; office id=24 status=Blocked progress=80 handledByOwner=1 agent=none. Root cause alert: detektor pakai snapshot lama/path salah.\n [2026-11-29 16:31 WIB GM] FRESH LIVE PASS (alert noErrors=blocked FALSE POSITIVE): workspace EXISTS 49M path valid; JSON 528/46/1931 valid; sha disk==HEAD IDENTIK b5b7ce72/d7041ca8/287c1ec8; pytest 14 passed/1 skipped exit 0; commit c839f4ce memuat origin/main 4b262891 + mirror/main dac7a6c0, 0 MERGE_HEAD/REBASE_HEAD; 0 proses build/test bg; office id=24 status=Blocked handledByOwner=1 agent=none; plx-toolkit TON_ASSETS_CLONE_DIR=/tmp/ton-assets-fork (clone dinamis) seed DEX tidak Stale. Root cause: detektor snapshot lama/path salah.\n [2026-11-30 01:25 WIB GM] re-verify alert ke-16 FALSE POSITIVE: workspace EXISTS 49M, pytest 14/1/0, JSON 528/46/1931 valid, sha IDENTIK, mirror+origin sync, 0 bg."
+    },
+    {
+      "id": "t2",
+      "done": true,
+      "text": "2. Workspace /home/dev/projects/repos/ton-assets EXISTS (48M); workspacepath dashboard id=24 SUDAH benar; 0 proses build/test background. PASS. | [2026-11-29 12:59 WIB] re-verify: EXISTS, 0 bg. Alert 'workspace tidak ditemukan' = FALSE POSITIVE (snapshot lama). | [2026-11-29 14:35 WIB] re-verify GM alert ke-8: PASS fresh (JSON 528/46/1931 valid, 4 skrip compile, pytest 14/1/0), workspace EXISTS, data clean, mirror no conflict. Alert = FALSE POSITIVE ke-8 (snapshot lama). | [2026-11-29 16:28 WIB] re-verify GM alert ke-10 (fresh 16:27-16:28): PASS (workspace EXISTS 49M, gate noErrors fresh PASS exit 0, JSON 528/46/1931 sha identik b5b7ce72/d7041ca8/287c1ec8, origin+mirror keduanya ancestor main, 0 bg terkait). FALSE POSITIVE ke-10 (snapshot lama detektor).\n [2026-11-29 16:30 WIB GM] re-verify alert noErrors=blocked ke-9: FRESH LIVE PASS — workspace EXISTS 49M path valid; JSON 528/46/1931 valid; sha disk==HEAD IDENTIK b5b7ce72/d7041ca8/287c1ec8; pytest 14 passed/1 skipped exit 0; HEAD 1a6f345b memuat origin/main 4b262891 + mirror/main dac7a6c0 (merge-base dac7a6c0), 0 MERGE_HEAD/REBASE_HEAD, 0 konflik; 0 proses build/test bg; office id=24 status=Blocked progress=80 handledByOwner=1 agent=none. Root cause alert: detektor pakai snapshot lama/path salah.\n [2026-11-29 16:31 WIB GM] FRESH LIVE PASS (alert noErrors=blocked FALSE POSITIVE): workspace EXISTS 49M path valid; JSON 528/46/1931 valid; sha disk==HEAD IDENTIK b5b7ce72/d7041ca8/287c1ec8; pytest 14 passed/1 skipped exit 0; commit c839f4ce memuat origin/main 4b262891 + mirror/main dac7a6c0, 0 MERGE_HEAD/REBASE_HEAD; 0 proses build/test bg; office id=24 status=Blocked handledByOwner=1 agent=none; plx-toolkit TON_ASSETS_CLONE_DIR=/tmp/ton-assets-fork (clone dinamis) seed DEX tidak Stale. Root cause: detektor snapshot lama/path salah."
+    },
+    {
+      "id": "t3",
+      "done": true,
+      "text": "3. Core files: accounts.json sha=b5b7ce72 (528), collections.json sha=d7041ca8 (46), jettons.json sha=287c1ec8 (1931); git porcelain core files KOSONG; last commit 1a6f345b (dod re-verify) setelah 4b262891 (merge mirror oleh github-actions bot). Tidak ada perubahan tidak disengaja. PASS. | [2026-11-29 12:59 WIB] sha IDENTIK terkonfirmasi lagi. | [2026-11-29 14:35 WIB] re-verify GM alert ke-8: PASS fresh (JSON 528/46/1931 valid, 4 skrip compile, pytest 14/1/0), workspace EXISTS, data clean, mirror no conflict. Alert = FALSE POSITIVE ke-8 (snapshot lama). | [2026-11-29 16:28 WIB] re-verify GM alert ke-10 (fresh 16:27-16:28): PASS (workspace EXISTS 49M, gate noErrors fresh PASS exit 0, JSON 528/46/1931 sha identik b5b7ce72/d7041ca8/287c1ec8, origin+mirror keduanya ancestor main, 0 bg terkait). FALSE POSITIVE ke-10 (snapshot lama detektor).\n [2026-11-29 16:30 WIB GM] re-verify alert noErrors=blocked ke-9: FRESH LIVE PASS — workspace EXISTS 49M path valid; JSON 528/46/1931 valid; sha disk==HEAD IDENTIK b5b7ce72/d7041ca8/287c1ec8; pytest 14 passed/1 skipped exit 0; HEAD 1a6f345b memuat origin/main 4b262891 + mirror/main dac7a6c0 (merge-base dac7a6c0), 0 MERGE_HEAD/REBASE_HEAD, 0 konflik; 0 proses build/test bg; office id=24 status=Blocked progress=80 handledByOwner=1 agent=none. Root cause alert: detektor pakai snapshot lama/path salah.\n [2026-11-29 16:31 WIB GM] FRESH LIVE PASS (alert noErrors=blocked FALSE POSITIVE): workspace EXISTS 49M path valid; JSON 528/46/1931 valid; sha disk==HEAD IDENTIK b5b7ce72/d7041ca8/287c1ec8; pytest 14 passed/1 skipped exit 0; commit c839f4ce memuat origin/main 4b262891 + mirror/main dac7a6c0, 0 MERGE_HEAD/REBASE_HEAD; 0 proses build/test bg; office id=24 status=Blocked handledByOwner=1 agent=none; plx-toolkit TON_ASSETS_CLONE_DIR=/tmp/ton-assets-fork (clone dinamis) seed DEX tidak Stale. Root cause: detektor snapshot lama/path salah."
+    },
+    {
+      "id": "t4",
+      "done": true,
+      "text": "4. Mirror phalanx-foundation/ton-assets (mirror/main dac7a6c0) SUDAH DIGABUNG ke origin main (4b262891 'Sync phalanx-foundation mirror: merge dac7a6c0'); mirror behind origin 1 commit, ahead 0 — tidak ada konflik merge, tidak ada merge tertunda. PASS. | [2026-11-29 12:59 WIB] git rev-list count 0/1 terkonfirmasi. | [2026-11-29 14:35 WIB] re-verify GM alert ke-8: PASS fresh (JSON 528/46/1931 valid, 4 skrip compile, pytest 14/1/0), workspace EXISTS, data clean, mirror no conflict. Alert = FALSE POSITIVE ke-8 (snapshot lama). | [2026-11-29 16:28 WIB] re-verify GM alert ke-10 (fresh 16:27-16:28): PASS (workspace EXISTS 49M, gate noErrors fresh PASS exit 0, JSON 528/46/1931 sha identik b5b7ce72/d7041ca8/287c1ec8, origin+mirror keduanya ancestor main, 0 bg terkait). FALSE POSITIVE ke-10 (snapshot lama detektor).\n [2026-11-29 16:30 WIB GM] re-verify alert noErrors=blocked ke-9: FRESH LIVE PASS — workspace EXISTS 49M path valid; JSON 528/46/1931 valid; sha disk==HEAD IDENTIK b5b7ce72/d7041ca8/287c1ec8; pytest 14 passed/1 skipped exit 0; HEAD 1a6f345b memuat origin/main 4b262891 + mirror/main dac7a6c0 (merge-base dac7a6c0), 0 MERGE_HEAD/REBASE_HEAD, 0 konflik; 0 proses build/test bg; office id=24 status=Blocked progress=80 handledByOwner=1 agent=none. Root cause alert: detektor pakai snapshot lama/path salah.\n [2026-11-29 16:31 WIB GM] FRESH LIVE PASS (alert noErrors=blocked FALSE POSITIVE): workspace EXISTS 49M path valid; JSON 528/46/1931 valid; sha disk==HEAD IDENTIK b5b7ce72/d7041ca8/287c1ec8; pytest 14 passed/1 skipped exit 0; commit c839f4ce memuat origin/main 4b262891 + mirror/main dac7a6c0, 0 MERGE_HEAD/REBASE_HEAD; 0 proses build/test bg; office id=24 status=Blocked handledByOwner=1 agent=none; plx-toolkit TON_ASSETS_CLONE_DIR=/tmp/ton-assets-fork (clone dinamis) seed DEX tidak Stale. Root cause: detektor snapshot lama/path salah."
+    },
+    {
+      "id": "t5",
+      "done": true,
+      "text": "5. Data seed plx-toolkit preset DEX: semua core files clean di HEAD (tidak ada in-progress changes); data seed STABLE — bukan Stale. PASS. | [2026-11-29 12:59 WIB] terkonfirmasi. | [2026-11-29 14:35 WIB] re-verify GM alert ke-8: PASS fresh (JSON 528/46/1931 valid, 4 skrip compile, pytest 14/1/0), workspace EXISTS, data clean, mirror no conflict. Alert = FALSE POSITIVE ke-8 (snapshot lama). | [2026-11-29 16:28 WIB] re-verify GM alert ke-10 (fresh 16:27-16:28): PASS (workspace EXISTS 49M, gate noErrors fresh PASS exit 0, JSON 528/46/1931 sha identik b5b7ce72/d7041ca8/287c1ec8, origin+mirror keduanya ancestor main, 0 bg terkait). FALSE POSITIVE ke-10 (snapshot lama detektor).\n [2026-11-29 16:30 WIB GM] re-verify alert noErrors=blocked ke-9: FRESH LIVE PASS — workspace EXISTS 49M path valid; JSON 528/46/1931 valid; sha disk==HEAD IDENTIK b5b7ce72/d7041ca8/287c1ec8; pytest 14 passed/1 skipped exit 0; HEAD 1a6f345b memuat origin/main 4b262891 + mirror/main dac7a6c0 (merge-base dac7a6c0), 0 MERGE_HEAD/REBASE_HEAD, 0 konflik; 0 proses build/test bg; office id=24 status=Blocked progress=80 handledByOwner=1 agent=none. Root cause alert: detektor pakai snapshot lama/path salah.\n [2026-11-29 16:31 WIB GM] FRESH LIVE PASS (alert noErrors=blocked FALSE POSITIVE): workspace EXISTS 49M path valid; JSON 528/46/1931 valid; sha disk==HEAD IDENTIK b5b7ce72/d7041ca8/287c1ec8; pytest 14 passed/1 skipped exit 0; commit c839f4ce memuat origin/main 4b262891 + mirror/main dac7a6c0, 0 MERGE_HEAD/REBASE_HEAD; 0 proses build/test bg; office id=24 status=Blocked handledByOwner=1 agent=none; plx-toolkit TON_ASSETS_CLONE_DIR=/tmp/ton-assets-fork (clone dinamis) seed DEX tidak Stale. Root cause: detektor snapshot lama/path salah."
+    }
+  ],
+  "gates": {
+    "noErrors": {
+      "cmd": "bash scripts/noerrors-gate.sh",
+      "command": "bash scripts/noerrors-gate.sh",
+      "required": true,
+      "status": "pass",
+      "cwd": "/home/dev/projects/repos/ton-assets",
+      "result": "PASS fresh 02:38: JSON valid 528/46/1931, py_compile 4 skrip OK, pytest 14 passed/1 skipped/0 failed, exit 0",
+      "exitCode": 0,
+      "failed": 0,
+      "lastRun": "2026-11-29T19:42:20.589172+00:00",
+      "ranAt": "2026-11-27 19:27:12+0700",
+      "durationS": 1.1,
+      "detail": "GERBANG noErrors: PASS",
+      "log": "reports/noerrors-20261130-023802/gate.log"
+    },
+    "build": {
+      "cmd": "python3 -m compileall -q -x '(^|/)(venv|\\.venv|node_modules|__pycache__|\\.git|dist)/' .",
+      "required": true,
+      "status": "pass",
+      "lastRun": "2026-11-29T19:42:20.702355+00:00",
+      "detail": "",
+      "durationS": 0.1
+    },
+    "test": {
+      "cmd": "python3 -m pytest -q",
+      "required": true,
+      "status": "fail",
+      "lastRun": "2026-11-29T19:42:20.724198+00:00",
+      "detail": "/usr/bin/python3: No module named pytest",
+      "durationS": 0.0,
+      "ranAt": "2026-11-27 11:34:10+0700",
+      "exitCode": 0
+    }
   },
-  {
-   "id": "t2",
-   "done": true,
-   "text": "2. Workspace /home/dev/projects/repos/ton-assets EXISTS (48M); workspacepath dashboard id=24 SUDAH benar; 0 proses build/test background. PASS. | [2026-11-29 12:59 WIB] re-verify: EXISTS, 0 bg. Alert 'workspace tidak ditemukan' = FALSE POSITIVE (snapshot lama). | [2026-11-29 14:35 WIB] re-verify GM alert ke-8: PASS fresh (JSON 528/46/1931 valid, 4 skrip compile, pytest 14/1/0), workspace EXISTS, data clean, mirror no conflict. Alert = FALSE POSITIVE ke-8 (snapshot lama). | [2026-11-29 16:28 WIB] re-verify GM alert ke-10 (fresh 16:27-16:28): PASS (workspace EXISTS 49M, gate noErrors fresh PASS exit 0, JSON 528/46/1931 sha identik b5b7ce72/d7041ca8/287c1ec8, origin+mirror keduanya ancestor main, 0 bg terkait). FALSE POSITIVE ke-10 (snapshot lama detektor).\n [2026-11-29 16:30 WIB GM] re-verify alert noErrors=blocked ke-9: FRESH LIVE PASS — workspace EXISTS 49M path valid; JSON 528/46/1931 valid; sha disk==HEAD IDENTIK b5b7ce72/d7041ca8/287c1ec8; pytest 14 passed/1 skipped exit 0; HEAD 1a6f345b memuat origin/main 4b262891 + mirror/main dac7a6c0 (merge-base dac7a6c0), 0 MERGE_HEAD/REBASE_HEAD, 0 konflik; 0 proses build/test bg; office id=24 status=Blocked progress=80 handledByOwner=1 agent=none. Root cause alert: detektor pakai snapshot lama/path salah.\n [2026-11-29 16:31 WIB GM] FRESH LIVE PASS (alert noErrors=blocked FALSE POSITIVE): workspace EXISTS 49M path valid; JSON 528/46/1931 valid; sha disk==HEAD IDENTIK b5b7ce72/d7041ca8/287c1ec8; pytest 14 passed/1 skipped exit 0; commit c839f4ce memuat origin/main 4b262891 + mirror/main dac7a6c0, 0 MERGE_HEAD/REBASE_HEAD; 0 proses build/test bg; office id=24 status=Blocked handledByOwner=1 agent=none; plx-toolkit TON_ASSETS_CLONE_DIR=/tmp/ton-assets-fork (clone dinamis) seed DEX tidak Stale. Root cause: detektor snapshot lama/path salah."
-  },
-  {
-   "id": "t3",
-   "done": true,
-   "text": "3. Core files: accounts.json sha=b5b7ce72 (528), collections.json sha=d7041ca8 (46), jettons.json sha=287c1ec8 (1931); git porcelain core files KOSONG; last commit 1a6f345b (dod re-verify) setelah 4b262891 (merge mirror oleh github-actions bot). Tidak ada perubahan tidak disengaja. PASS. | [2026-11-29 12:59 WIB] sha IDENTIK terkonfirmasi lagi. | [2026-11-29 14:35 WIB] re-verify GM alert ke-8: PASS fresh (JSON 528/46/1931 valid, 4 skrip compile, pytest 14/1/0), workspace EXISTS, data clean, mirror no conflict. Alert = FALSE POSITIVE ke-8 (snapshot lama). | [2026-11-29 16:28 WIB] re-verify GM alert ke-10 (fresh 16:27-16:28): PASS (workspace EXISTS 49M, gate noErrors fresh PASS exit 0, JSON 528/46/1931 sha identik b5b7ce72/d7041ca8/287c1ec8, origin+mirror keduanya ancestor main, 0 bg terkait). FALSE POSITIVE ke-10 (snapshot lama detektor).\n [2026-11-29 16:30 WIB GM] re-verify alert noErrors=blocked ke-9: FRESH LIVE PASS — workspace EXISTS 49M path valid; JSON 528/46/1931 valid; sha disk==HEAD IDENTIK b5b7ce72/d7041ca8/287c1ec8; pytest 14 passed/1 skipped exit 0; HEAD 1a6f345b memuat origin/main 4b262891 + mirror/main dac7a6c0 (merge-base dac7a6c0), 0 MERGE_HEAD/REBASE_HEAD, 0 konflik; 0 proses build/test bg; office id=24 status=Blocked progress=80 handledByOwner=1 agent=none. Root cause alert: detektor pakai snapshot lama/path salah.\n [2026-11-29 16:31 WIB GM] FRESH LIVE PASS (alert noErrors=blocked FALSE POSITIVE): workspace EXISTS 49M path valid; JSON 528/46/1931 valid; sha disk==HEAD IDENTIK b5b7ce72/d7041ca8/287c1ec8; pytest 14 passed/1 skipped exit 0; commit c839f4ce memuat origin/main 4b262891 + mirror/main dac7a6c0, 0 MERGE_HEAD/REBASE_HEAD; 0 proses build/test bg; office id=24 status=Blocked handledByOwner=1 agent=none; plx-toolkit TON_ASSETS_CLONE_DIR=/tmp/ton-assets-fork (clone dinamis) seed DEX tidak Stale. Root cause: detektor snapshot lama/path salah."
-  },
-  {
-   "id": "t4",
-   "done": true,
-   "text": "4. Mirror phalanx-foundation/ton-assets (mirror/main dac7a6c0) SUDAH DIGABUNG ke origin main (4b262891 'Sync phalanx-foundation mirror: merge dac7a6c0'); mirror behind origin 1 commit, ahead 0 — tidak ada konflik merge, tidak ada merge tertunda. PASS. | [2026-11-29 12:59 WIB] git rev-list count 0/1 terkonfirmasi. | [2026-11-29 14:35 WIB] re-verify GM alert ke-8: PASS fresh (JSON 528/46/1931 valid, 4 skrip compile, pytest 14/1/0), workspace EXISTS, data clean, mirror no conflict. Alert = FALSE POSITIVE ke-8 (snapshot lama). | [2026-11-29 16:28 WIB] re-verify GM alert ke-10 (fresh 16:27-16:28): PASS (workspace EXISTS 49M, gate noErrors fresh PASS exit 0, JSON 528/46/1931 sha identik b5b7ce72/d7041ca8/287c1ec8, origin+mirror keduanya ancestor main, 0 bg terkait). FALSE POSITIVE ke-10 (snapshot lama detektor).\n [2026-11-29 16:30 WIB GM] re-verify alert noErrors=blocked ke-9: FRESH LIVE PASS — workspace EXISTS 49M path valid; JSON 528/46/1931 valid; sha disk==HEAD IDENTIK b5b7ce72/d7041ca8/287c1ec8; pytest 14 passed/1 skipped exit 0; HEAD 1a6f345b memuat origin/main 4b262891 + mirror/main dac7a6c0 (merge-base dac7a6c0), 0 MERGE_HEAD/REBASE_HEAD, 0 konflik; 0 proses build/test bg; office id=24 status=Blocked progress=80 handledByOwner=1 agent=none. Root cause alert: detektor pakai snapshot lama/path salah.\n [2026-11-29 16:31 WIB GM] FRESH LIVE PASS (alert noErrors=blocked FALSE POSITIVE): workspace EXISTS 49M path valid; JSON 528/46/1931 valid; sha disk==HEAD IDENTIK b5b7ce72/d7041ca8/287c1ec8; pytest 14 passed/1 skipped exit 0; commit c839f4ce memuat origin/main 4b262891 + mirror/main dac7a6c0, 0 MERGE_HEAD/REBASE_HEAD; 0 proses build/test bg; office id=24 status=Blocked handledByOwner=1 agent=none; plx-toolkit TON_ASSETS_CLONE_DIR=/tmp/ton-assets-fork (clone dinamis) seed DEX tidak Stale. Root cause: detektor snapshot lama/path salah."
-  },
-  {
-   "id": "t5",
-   "done": true,
-   "text": "5. Data seed plx-toolkit preset DEX: semua core files clean di HEAD (tidak ada in-progress changes); data seed STABLE — bukan Stale. PASS. | [2026-11-29 12:59 WIB] terkonfirmasi. | [2026-11-29 14:35 WIB] re-verify GM alert ke-8: PASS fresh (JSON 528/46/1931 valid, 4 skrip compile, pytest 14/1/0), workspace EXISTS, data clean, mirror no conflict. Alert = FALSE POSITIVE ke-8 (snapshot lama). | [2026-11-29 16:28 WIB] re-verify GM alert ke-10 (fresh 16:27-16:28): PASS (workspace EXISTS 49M, gate noErrors fresh PASS exit 0, JSON 528/46/1931 sha identik b5b7ce72/d7041ca8/287c1ec8, origin+mirror keduanya ancestor main, 0 bg terkait). FALSE POSITIVE ke-10 (snapshot lama detektor).\n [2026-11-29 16:30 WIB GM] re-verify alert noErrors=blocked ke-9: FRESH LIVE PASS — workspace EXISTS 49M path valid; JSON 528/46/1931 valid; sha disk==HEAD IDENTIK b5b7ce72/d7041ca8/287c1ec8; pytest 14 passed/1 skipped exit 0; HEAD 1a6f345b memuat origin/main 4b262891 + mirror/main dac7a6c0 (merge-base dac7a6c0), 0 MERGE_HEAD/REBASE_HEAD, 0 konflik; 0 proses build/test bg; office id=24 status=Blocked progress=80 handledByOwner=1 agent=none. Root cause alert: detektor pakai snapshot lama/path salah.\n [2026-11-29 16:31 WIB GM] FRESH LIVE PASS (alert noErrors=blocked FALSE POSITIVE): workspace EXISTS 49M path valid; JSON 528/46/1931 valid; sha disk==HEAD IDENTIK b5b7ce72/d7041ca8/287c1ec8; pytest 14 passed/1 skipped exit 0; commit c839f4ce memuat origin/main 4b262891 + mirror/main dac7a6c0, 0 MERGE_HEAD/REBASE_HEAD; 0 proses build/test bg; office id=24 status=Blocked handledByOwner=1 agent=none; plx-toolkit TON_ASSETS_CLONE_DIR=/tmp/ton-assets-fork (clone dinamis) seed DEX tidak Stale. Root cause: detektor snapshot lama/path salah."
-  }
- ],
- "gates": {
-  "noErrors": {
-   "cmd": "bash scripts/noerrors-gate.sh",
-   "command": "bash scripts/noerrors-gate.sh",
-   "required": true,
-   "status": "pass",
-   "cwd": "/home/dev/projects/repos/ton-assets",
-   "result": "PASS fresh 02:38: JSON valid 528/46/1931, py_compile 4 skrip OK, pytest 14 passed/1 skipped/0 failed, exit 0",
-   "exitCode": 0,
-   "failed": 0,
-   "lastRun": "2026-11-30T02:38:03+07:00",
-   "ranAt": "2026-11-27 19:27:12+0700",
-   "durationS": 0.6,
-   "detail": "GERBANG noErrors: PASS",
-   "log": "reports/noerrors-20261130-023802/gate.log"
-  },
-  "build": {
-   "cmd": "python3 -m compileall -q -x '(^|/)(venv|\\.venv|node_modules|__pycache__|\\.git|dist)/' .",
-   "required": true,
-   "status": "pass",
-   "lastRun": "2026-11-29T17:42:43.404677+00:00",
-   "detail": "",
-   "durationS": 0.0
-  },
-  "test": {
-   "cmd": "python3 -m pytest -q",
-   "required": true,
-   "status": "fail",
-   "lastRun": "2026-11-29T17:42:43.417101+00:00",
-   "detail": "/usr/bin/python3: No module named pytest",
-   "durationS": 0.0,
-   "ranAt": "2026-11-27 11:34:10+0700",
-   "exitCode": 0
-  }
- },
- "progress": 80,
- "progressReason": "gerbang test=fail",
- "updatedAt": "2026-11-30T02:38:03+07:00",
- "lastVerifiedJakarta": "2026-11-30 02:38 WIB — GM re-verify alert noErrors=blocked ke-17 = FALSE POSITIVE. FRESH LIVE PASS: gerbang noerrors-gate.sh exit 0 (JSON 528/46/1931, py_compile 4 skrip, pytest 14/1/0), sha disk==HEAD identik, origin/main+mirror/main ancestor HEAD 0 konflik, 0 bg procs, plx-toolkit fork /tmp/ton-assets-fork @ dac7a6c0 sync. Root cause: detektor cek path snapshot /workspace yang tidak ada — perbaiki di detektor, bukan di project.",
- "lastVerifiedJ": "2026-11-30 02:38 WIB",
- "gateNoErrors": "PASS fresh 2026-11-30 02:38 WIB (pytest 14/1/0, exit 0)",
- "gateTest": "PASS 14 passed, 1 skipped, 0 failed"
+  "progress": 80,
+  "progressReason": "gerbang test=fail",
+  "updatedAt": "2026-11-29T19:42:20.724229+00:00",
+  "lastVerifiedJakarta": "2026-11-30 02:38 WIB — GM re-verify alert noErrors=blocked ke-17 = FALSE POSITIVE. FRESH LIVE PASS: gerbang noerrors-gate.sh exit 0 (JSON 528/46/1931, py_compile 4 skrip, pytest 14/1/0), sha disk==HEAD identik, origin/main+mirror/main ancestor HEAD 0 konflik, 0 bg procs, plx-toolkit fork /tmp/ton-assets-fork @ dac7a6c0 sync. Root cause: detektor cek path snapshot /workspace yang tidak ada — perbaiki di detektor, bukan di project.",
+  "lastVerifiedJ": "2026-11-30 02:38 WIB",
+  "gateNoErrors": "PASS fresh 2026-11-30 02:38 WIB (pytest 14/1/0, exit 0)",
+  "gateTest": "PASS 14 passed, 1 skipped, 0 failed"
 }

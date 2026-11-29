@@ -1,0 +1,70 @@
+{
+    "projectId": 24,
+    "name": "TON Assets Registry",
+    "workspacePath": "/home/dev/projects/repos/ton-assets",
+    "workspaceExists": true,
+    "requirements": [],
+    "todos": [
+        {
+            "id": "t1",
+            "text": "1. Konfirmasi 'DO NOT WORK ON' / Blocked — DONE (re-verifikasi 2026-11-24): Office record id=24 status=Blocked, category='Handled by Owner', handledbyowner=1, agent=none. Tidak ada agen yang memodifikasi kode; owner yang pegang repo.",
+            "done": true
+        },
+        {
+            "id": "t2",
+            "text": "2. Verifikasi direktori lokal & proses background — DONE: klaim 'workspace tidak ditemukan' = FALSE POSITIVE. Workspace NYATA /home/dev/projects/repos/ton-assets (44M, HEAD 39f855a0, branch main, origin/main ahead 0/behind 0, up to date). 0 proses build/test/generator ton-assets berjalan (satu-satunya match ps = sesi audit ini sendiri). 0 entri crontab, 0 unit systemd terkait.",
+            "done": true
+        },
+        {
+            "id": "t3",
+            "text": "3. Integritas file data inti — DONE: git status --porcelain untuk accounts.json/collections.json/jettons.json = KOSONG (identik HEAD). sha256 file kerja == sha256 blob HEAD: accounts b5b7ce72, collections fcbf348e, jettons 0c47c440. Tidak ada perubahan tak sengaja. Tidak ada MERGE_HEAD / REBASE_HEAD / CHERRY_PICK_HEAD / rebase-merge / rebase-apply. 0 PR terbuka di kedua repo.",
+            "done": true
+        },
+        {
+            "id": "t4",
+            "text": "4. Sinkronisasi mirror — DONE: mirror phalanx-foundation/ton-assets = dac7a6c0, fork KelvinHernata/ton-assets = 39f855a0. rev-list --left-right --count mirror/main...origin/main = 83 / 0 → mirror LEBIH MAJU 83 commit, fork 0 commit unik. git merge-base --is-ancestor origin/main mirror/main = TRUE → fast-forward bersih, TIDAK ADA konflik merge tertunda. Backport fork tertinggal (bukan konflik).",
+            "done": true
+        },
+        {
+            "id": "t5",
+            "text": "5. Dependensi seed plx-toolkit — DONE, status FRESH (bukan Stale): plx-toolkit TIDAK membaca file lokal owner. ton_assets_pr.py memakai TON_ASSETS_REPO=tonkeeper/ton-assets + fork phalanx-foundation/ton-assets via clone ke /tmp/ton-assets-fork (remote GitHub). dexes.py mengambil preset DEX langsung dari API live (api.ston.fi, megaton.fi, assets.dedust.io, api.backed.fi). grep 'projects/repos/ton-assets' di plx-toolkit/api+web = 0 hit. Karena tidak ada perubahan file lokal owner (todo 3 bersih), seed TIDAK stale.",
+            "done": true
+        }
+    ],
+    "gates": {
+        "noErrors": {
+            "cmd": "bash scripts/noerrors-gate.sh",
+            "command": "bash scripts/noerrors-gate.sh",
+            "required": true,
+            "status": "pass",
+            "cwd": "/home/dev/projects/repos/ton-assets",
+            "result": "PASS 14 passed, 1 skipped, 0 failed (pytest exit 0); registry JSON valid (528/45/1908 entri); py_compile 4 skrip OK",
+            "exitCode": 0,
+            "failed": 0,
+            "lastRun": "2026-11-24T16:49:04.738157+00:00",
+            "ranAt": "2026-11-24 23:49:04+0700",
+            "durationS": 0.2,
+            "detail": "GERBANG noErrors: PASS",
+            "log": "reports/noerrors-20261124-234901/gate.log"
+        },
+        "build": {
+            "cmd": "python3 -m compileall -q -x '(^|/)(venv|\\.venv|node_modules|__pycache__|\\.git|dist)/' .",
+            "required": true,
+            "status": "pass",
+            "lastRun": "2026-11-24T15:41:42.954638+00:00",
+            "detail": "",
+            "durationS": 0.0
+        },
+        "test": {
+            "cmd": "python3 -m pytest -q",
+            "required": true,
+            "status": "fail",
+            "lastRun": "2026-11-24T15:41:42.966966+00:00",
+            "detail": "/usr/bin/python3: No module named pytest",
+            "durationS": 0.0
+        }
+    },
+    "progress": 60,
+    "progressReason": "gerbang test=fail",
+    "updatedAt": "2026-11-24T16:49:04.738188+00:00"
+}

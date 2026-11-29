@@ -1,0 +1,144 @@
+{
+  "projectId": 24,
+  "name": "TON Assets Registry",
+  "workspacePath": "/home/dev/projects/repos/ton-assets",
+  "workspaceExists": true,
+  "requirements": [],
+  "todos": [
+    {
+      "id": "t1",
+      "text": "1. Status 'DO NOT WORK ON' / Blocked — DONE (re-verifikasi 20 Nov 2026): project id=24 status=Blocked",
+      "done": false
+    },
+    {
+      "id": "t2",
+      "text": "category='Handled by Owner', agent=none. Tidak ada agen yang boleh mengubah kode/data repo ini.",
+      "done": false
+    },
+    {
+      "id": "t3",
+      "text": "2. Verifikasi direktori lokal & proses background — DONE: workspace NYATA dan STABIL di /home/dev/projects/repos/ton-assets (41M, 960 file",
+      "done": false
+    },
+    {
+      "id": "t4",
+      "text": "HEAD 39f855a0). Klaim gate 'workspace tidak ditemukan' = FALSE POSITIVE (record tidak memuat workspacePath yang valid). 0 proses build/test/generator ton-assets berjalan",
+      "done": false
+    },
+    {
+      "id": "t5",
+      "text": "0 entri cron ton-assets. Satu-satunya proses yang match keyword adalah sesi audit agent itu sendiri.",
+      "done": false
+    },
+    {
+      "id": "t6",
+      "text": "3. Cek log aktivitas & integritas 3 file data — DONE: working tree 100% limpa (git status --porcelain = 0 baris). accounts.json (b5b7ce72)",
+      "done": false
+    },
+    {
+      "id": "t7",
+      "text": "collections.json (fcbf348e)",
+      "done": false
+    },
+    {
+      "id": "t8",
+      "text": "jettons.json (0c47c440) byte-identik antara HEAD dan origin/main. TIDAK ada perubahan tak disengaja pada file inti. Catatan: clone audit lama /tmp/ton-assets-check menyimpan 1 perubahan belum di-commit (accounts/ston.yaml + artefak .dod.json & to_review/ton-labels/) — di luar workspace resmi",
+      "done": false
+    },
+    {
+      "id": "t9",
+      "text": "tidak menyentuh data registry",
+      "done": false
+    },
+    {
+      "id": "t10",
+      "text": "menunggu keputusan owner.",
+      "done": false
+    },
+    {
+      "id": "t11",
+      "text": "4. Sinkronisasi mirror vs repo utama — DONE: fork KelvinHernata/ton-assets HEAD=39f855a0 = origin/main (ahead 0 / behind 0). Mirror phalanx-foundation/ton-assets HEAD=dac7a6c08 (lebih maju). Diff 22 file yaml (+448/-18) = mirror memuat update yang belum di-backport ke fork",
+      "done": false
+    },
+    {
+      "id": "t12",
+      "text": "BUKAN konflik. git merge-tree local↔mirror: 0 conflict marker. Tidak ada MERGE_HEAD/rebase/cherry-pick tertunda. Upstream tonkeeper/ton-assets kini di 39446ed4 (fork tertinggal",
+      "done": false
+    },
+    {
+      "id": "t13",
+      "text": "normal untuk fork katalog data).",
+      "done": false
+    },
+    {
+      "id": "t14",
+      "text": "5. Ketergantungan seed plx-toolkit (preset DEX) — DONE, verdict TIDAK STALE: token_listing_service.py (plx-toolkit-api) meng-clone repo secara RUNTIME ke tempfile.mkdtemp(prefix='ton-assets-pr-') dan menulis YAML di clone tsb. Tidak ada file jettons.json/accounts.json/collections.json yang di-commit sebagai seed di plx-toolkit-api",
+      "done": false
+    },
+    {
+      "id": "t15",
+      "text": "dan tidak ada referensi ke KelvinHernata/ton-assets. Preset DEX tidak bergantung pada file yang sedang berubah. Tidak perlu penandaan Stale.",
+      "done": false
+    },
+    {
+      "id": "t16",
+      "text": "KESIMPULAN GERBANG noErrors=blocked: BUKAN error teknis. Workspace ada",
+      "done": false
+    },
+    {
+      "id": "t17",
+      "text": "bersih",
+      "done": false
+    },
+    {
+      "id": "t18",
+      "text": "konsisten. Gerbang memblokir karena record project tidak memuat workspacePath yang valid. Tindakan: workspacePath record sudah diperbaiki ke /home/dev/projects/repos/ton-assets — perlu re-run gerbang. Status project tetap Blocked / DO NOT WORK ON (keputusan owner",
+      "done": false
+    },
+    {
+      "id": "t19",
+      "text": "bukan karena gate).",
+      "done": false
+    }
+  ],
+  "gates": {
+    "lint": {
+      "cmd": "python3 -m compileall -q .",
+      "required": true,
+      "status": "pass",
+      "lastRun": "2026-11-22T11:41:28.471724+00:00",
+      "detail": "",
+      "durationS": 0.0
+    },
+    "build": {
+      "cmd": "python3 -m compileall -q .",
+      "required": true,
+      "status": "pass",
+      "lastRun": "2026-11-22T11:41:28.511219+00:00",
+      "detail": "",
+      "durationS": 0.0
+    },
+    "noErrors": {
+      "cmd": "python3 -m compileall -q .",
+      "required": true,
+      "status": "pass",
+      "lastRun": "2026-11-22T11:41:28.550389+00:00",
+      "detail": "",
+      "durationS": 0.0
+    },
+    "uiConsistency": {
+      "cmd": "",
+      "required": false,
+      "manual": true,
+      "status": "unknown",
+      "lastRun": null,
+      "detail": ""
+    }
+  },
+  "userApproved": false,
+  "approvedAt": null,
+  "createdAt": "2026-11-20T03:40:41.806747+00:00",
+  "updatedAt": "2026-11-22T11:41:28.550419+00:00",
+  "progress": 60,
+  "progressReason": "19 todo belum selesai"
+}

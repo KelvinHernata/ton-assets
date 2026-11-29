@@ -1,0 +1,11 @@
+{
+  "verified_at_jakarta": "2026-11-29 14:35 WIB — RE-VERIFY alert 'noErrors=blocked (workspace tidak ditemukan)' = FALSE POSITIVE ke-8; gerbang noErrors PASS fresh LIVE (exit 0): JSON valid accounts=528/collections=46/jettons=1931, 4 skrip Python compile OK (dexes/generator/parser/utlis), pytest 14 passed/1 skipped. Workspace /home/dev/projects/repos/ton-assets EXISTS & workspacepath dashboard id=24 sudah benar. Data files clean (porcelain kosong, sha b5b7ce72/d7041ca8/287c1ec8). Mirror sync: main 1a6f345b, origin/main 4b262891, no conflict, no pending merge. Root cause: detektor pakai snapshot lama / path salah.",
+  "workspace": "/home/dev/projects/repos/ton-assets (primary, valid)",
+  "workspace_exists": true,
+  "head": "1a6f345b",
+  "branch": "main",
+  "data_files_clean": "porcelain accounts/collections/jettons kosong; sha b5b7ce72/d7041ca8/287c1ec8 (fresh 14:35)",
+  "mirror_sync": "local main 1a6f345b = origin/main 4b262891 + dod re-verify commit; 0 conflict, 0 pending merge",
+  "gate_noerrors": "PASS (fresh 2026-11-29 14:35 WIB)",
+  "status": "pass"
+}

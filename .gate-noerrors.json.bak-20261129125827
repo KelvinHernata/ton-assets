@@ -1,0 +1,11 @@
+{
+  "verified_at_jakarta": "2026-11-29 12:58 WIB — RE-VERIFY alert 'noErrors=blocked (workspace tidak ditemukan)' = FALSE POSITIVE ke-7; gerbang noErrors PASS fresh LIVE (exit 0, JSON 528/46/1931 valid, 4 skrip kompilasi, pytest 14/1/0) di /home/dev/projects/repos/ton-assets (HEAD 1a6f345b, main). Root cause tetap: detektor memakai snapshot lama / workspace path salah; direktori valid & workspacepath dashboard sudah benar menunjuk /home/dev/projects/repos/ton-assets.",
+  "workspace": "/home/dev/projects/repos/ton-assets (primary, valid)",
+  "workspace_exists": true,
+  "head": "1a6f345b",
+  "branch": "main",
+  "data_files_clean": "git status accounts.json collections.json jettons.json = clean; sha b5b7ce72/d7041ca8/287c1ec8",
+  "mirror_sync": "origin main 4b262891 = merge dari mirror dac7a6c0; mirror BEHIND origin 0/1 commit, no conflict, no pending merge",
+  "gate_noerrors": "PASS (fresh 2026-11-29 12:58:11 WIB, reports/noerrors-20261129-125811/gate.log)",
+  "status": "pass"
+}

@@ -1,0 +1,24 @@
+============================= test session starts ==============================
+platform linux -- Python 3.14.9, pytest-9.2.0, pluggy-1.7.0 -- /home/dev/.hermes/installs/fbd349722a12ab71/environments/f891c5349905465992f1a58d4c7e62d3/venv/bin/python3.14
+cachedir: .pytest_cache
+rootdir: /home/dev/projects/repos/ton-assets
+plugins: anyio-4.15.1
+collecting ... collected 15 items
+
+tests/test_registry_integrity.py::test_data_file_is_valid_json[accounts.json] PASSED [  6%]
+tests/test_registry_integrity.py::test_data_file_is_valid_json[collections.json] PASSED [ 13%]
+tests/test_registry_integrity.py::test_data_file_is_valid_json[jettons.json] PASSED [ 20%]
+tests/test_registry_integrity.py::test_data_file_non_zero_and_utf8[accounts.json] PASSED [ 26%]
+tests/test_registry_integrity.py::test_data_file_non_zero_and_utf8[collections.json] PASSED [ 33%]
+tests/test_registry_integrity.py::test_data_file_non_zero_and_utf8[jettons.json] PASSED [ 40%]
+tests/test_registry_integrity.py::test_catalog_fragment_dir_matches_json[accounts] PASSED [ 46%]
+tests/test_registry_integrity.py::test_catalog_fragment_dir_matches_json[collections] PASSED [ 53%]
+tests/test_registry_integrity.py::test_catalog_fragment_dir_matches_json[jettons] PASSED [ 60%]
+tests/test_registry_integrity.py::test_python_tooling_compiles[generator.py] PASSED [ 66%]
+tests/test_registry_integrity.py::test_python_tooling_compiles[parser.py] PASSED [ 73%]
+tests/test_registry_integrity.py::test_python_tooling_compiles[dexes.py] PASSED [ 80%]
+tests/test_registry_integrity.py::test_python_tooling_compiles[utlis.py] PASSED [ 86%]
+tests/test_registry_integrity.py::test_generator_module_defines_entrypoints PASSED [ 93%]
+tests/test_registry_integrity.py::test_modules_importable SKIPPED (d...) [100%]
+
+======================== 14 passed, 1 skipped in 0.07s =========================
