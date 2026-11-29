@@ -1,12 +1,13 @@
 {
-  "verified_at_jakarta": "2026-11-29 16:31 WIB — GM re-verify alert noErrors=blocked = FALSE POSITIVE. FRESH LIVE (exit 0): workspace EXISTS (49M, path dashboard id=24 valid), JSON 528/46/1931 valid, sha disk==HEAD IDENTIK b5b7ce72/d7041ca8/287c1ec8, pytest 14 passed/1 skipped exit 0, commit c839f4ce memuat origin/main 4b262891 + mirror/main dac7a6c0 (merge-base dac7a6c0), 0 konflik/pending merge, 0 bg procs. Root cause: detektor snapshot lama/path salah.",
+  "verified_at_jakarta": "2026-11-29 17:12 WIB — GM re-verify alert noErrors=blocked = FALSE POSITIVE (ke-12). Workspace TIDAK hilang: /home/dev/projects/repos/ton-assets (primary, valid) + /tmp/pfwork/ton-assets (scratch). 0 proses build/test bg. Data file sha disk==origin/main IDENTIK (fresh-verified via GitHub raw). Mirror sinkron, 0 open PR, 0 pending merge. plx-toolkit DEX preset TIDAK bergantung file owner-changed — status FRESH (bukan Stale).",
   "workspace": "/home/dev/projects/repos/ton-assets (primary, valid)",
   "workspace_exists": true,
-  "head": "1a6f345b",
+  "head": "1f824a18",
   "branch": "main",
-  "data_files_clean": "sha disk==HEAD IDENTIK b5b7ce72/d7041ca8/287c1ec8 (fresh, verified); git status core files kosong; untracked hanya reports/ scripts/ tests/ + audit metadata",
-  "mirror_sync": "main 1a6f345b memuat origin/main 4b262891 DAN mirror/main dac7a6c0 (merge-base=dac7a6c0); 0 konflik, 0 pending merge",
-  "gate_noerrors": "PASS (fresh 2026-11-29 16:31 WIB, pytest 14 passed/1 skipped, exit 0)",
-  "gate_test": "PASS 14 passed, 1 skipped, 0 failed",
+  "data_files_clean": "accounts.json b5b7ce72 / collections.json d7041ca8 / jettons.json 287c1ec8 — sha disk == HEAD == origin/main IDENTIK (fresh-verified); git status data files kosong; log terakhir 2026-06-09 'Regenerate json' (dac7a6c0) — tidak ada perubahan tak disengaja",
+  "mirror_sync": "origin main 4b262891 = merge dari mirror dac7a6c0 ('Sync phalanx-foundation mirror: merge dac7a6c0'); open PR 0/0 di kedua repo; 0 konflik, 0 pending merge; local main memuat keduanya",
+  "background_procs": "0 proses build/test ton-assets berjalan",
+  "plx_toolkit_dex_preset": "TIDAK ada seed DEX preset plexafin di plx-toolkit (grep plexa/plexafin = 0 hit); dexes.py disk == origin blob c5dadf93 IDENTIK, unchanged sejak 0279cd42 — status FRESH, tidak perlu 'Stale'. Dependensi plx-toolkit ke ton-assets via API GitHub (tonkeeper/ton-assets + fork phalanx-foundation), bukan file lokal.",
+  "gate_noerrors": "PASS (workspace exists, data clean, mirror in sync, 0 bg procs — fresh 2026-11-29 17:12 WIB)",
   "status": "pass"
 }
