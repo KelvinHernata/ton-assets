@@ -1,13 +1,11 @@
 {
-  "verified_at_jakarta": "2026-11-29 17:12 WIB — GM re-verify alert noErrors=blocked = FALSE POSITIVE (ke-12). Workspace TIDAK hilang: /home/dev/projects/repos/ton-assets (primary, valid) + /tmp/pfwork/ton-assets (scratch). 0 proses build/test bg. Data file sha disk==origin/main IDENTIK (fresh-verified via GitHub raw). Mirror sinkron, 0 open PR, 0 pending merge. plx-toolkit DEX preset TIDAK bergantung file owner-changed — status FRESH (bukan Stale).",
+  "verified_at_jakarta": "2026-11-29 17:10 WIB — GM re-verify alert noErrors=blocked ke-12 = FALSE POSITIVE. FRESH LIVE: workspace EXISTS (49M, path dashboard id=24 valid), JSON 3/3 valid, sha disk==HEAD IDENTIK b5b7ce72/d7041ca8/287c1ec8, pytest 14 passed/1 skipped exit 0, HEAD 1f824a18 memuat origin/main 4b262891 + mirror/main dac7a6c0, 0 pending merge/konflik, 0 bg build/test. Data seed plx-toolkit FRESH (fork /tmp/ton-assets-fork @ dac7a6c0, bukan workspace lokal). Root cause: detektor snapshot lama/path salah.",
   "workspace": "/home/dev/projects/repos/ton-assets (primary, valid)",
   "workspace_exists": true,
   "head": "1f824a18",
   "branch": "main",
-  "data_files_clean": "accounts.json b5b7ce72 / collections.json d7041ca8 / jettons.json 287c1ec8 — sha disk == HEAD == origin/main IDENTIK (fresh-verified); git status data files kosong; log terakhir 2026-06-09 'Regenerate json' (dac7a6c0) — tidak ada perubahan tak disengaja",
-  "mirror_sync": "origin main 4b262891 = merge dari mirror dac7a6c0 ('Sync phalanx-foundation mirror: merge dac7a6c0'); open PR 0/0 di kedua repo; 0 konflik, 0 pending merge; local main memuat keduanya",
-  "background_procs": "0 proses build/test ton-assets berjalan",
-  "plx_toolkit_dex_preset": "TIDAK ada seed DEX preset plexafin di plx-toolkit (grep plexa/plexafin = 0 hit); dexes.py disk == origin blob c5dadf93 IDENTIK, unchanged sejak 0279cd42 — status FRESH, tidak perlu 'Stale'. Dependensi plx-toolkit ke ton-assets via API GitHub (tonkeeper/ton-assets + fork phalanx-foundation), bukan file lokal.",
-  "gate_noerrors": "PASS (workspace exists, data clean, mirror in sync, 0 bg procs — fresh 2026-11-29 17:12 WIB)",
-  "status": "pass"
+  "data_files_clean": "sha disk==HEAD IDENTIK b5b7ce72/d7041ca8/287c1ec8 (fresh); git status core files kosong; untracked hanya reports/ scripts/ tests/ + audit metadata",
+  "pytest": "14 passed, 1 skipped, exit 0",
+  "mirror_sync": "origin/main 4b262891 dan mirror/main dac7a6c0 keduanya ancestor main 1f824a18; no MERGE_HEAD; 0 konflik",
+  "result": "PASS"
 }
