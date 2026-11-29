@@ -1,12 +1,12 @@
 {
-  "verified_at_jakarta": "2026-11-29 16:29 WIB — GM re-verify alert noErrors=blocked (workspace tidak ditemukan) = FALSE POSITIVE. FRESH LIVE (exit 0): workspace EXISTS (49M) di /home/dev/projects/repos/ton-assets (path dashboard id=24 valid); JSON valid accounts=528/collections=46/jettons=1931; sha disk==HEAD IDENTIK b5b7ce72/d7041ca8/287c1ec8; pytest 14 passed/1 skipped exit 0; HEAD 1a6f345b memuat origin/main 4b262891 DAN mirror/main dac7a6c0 (merge-base=dac7a6c0), 0 MERGE_HEAD/REBASE_HEAD, 0 pending merge; 0 proses build/test background; office id=24 status=Blocked, progress=80, handledByOwner=1, agent=none; t5 plx-toolkit pakai TON_ASSETS_CLONE_DIR=/tmp/ton-assets-fork (clone dinamis) — seed preset DEX tidak Stale. Root cause: detektor memakai snapshot lama / path salah.",
+  "verified_at_jakarta": "2026-11-29 16:31 WIB — GM re-verify alert noErrors=blocked = FALSE POSITIVE. FRESH LIVE (exit 0): workspace EXISTS (49M, path dashboard id=24 valid), JSON 528/46/1931 valid, sha disk==HEAD IDENTIK b5b7ce72/d7041ca8/287c1ec8, pytest 14 passed/1 skipped exit 0, commit c839f4ce memuat origin/main 4b262891 + mirror/main dac7a6c0 (merge-base dac7a6c0), 0 konflik/pending merge, 0 bg procs. Root cause: detektor snapshot lama/path salah.",
   "workspace": "/home/dev/projects/repos/ton-assets (primary, valid)",
   "workspace_exists": true,
   "head": "1a6f345b",
   "branch": "main",
   "data_files_clean": "sha disk==HEAD IDENTIK b5b7ce72/d7041ca8/287c1ec8 (fresh, verified); git status core files kosong; untracked hanya reports/ scripts/ tests/ + audit metadata",
   "mirror_sync": "main 1a6f345b memuat origin/main 4b262891 DAN mirror/main dac7a6c0 (merge-base=dac7a6c0); 0 konflik, 0 pending merge",
-  "gate_noerrors": "PASS (fresh, pytest 14 passed/1 skipped, exit 0)",
+  "gate_noerrors": "PASS (fresh 2026-11-29 16:31 WIB, pytest 14 passed/1 skipped, exit 0)",
   "gate_test": "PASS 14 passed, 1 skipped, 0 failed",
   "status": "pass"
 }
