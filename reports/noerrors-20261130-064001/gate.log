@@ -1,0 +1,20 @@
+Workspace : /home/dev/projects/repos/ton-assets
+Python    : Python 3.14.9
+Mulai     : 2026-11-30 06:40:01 WIB
+
+===== [1] Berkas registry JSON =====
+  accounts.json OK (528 entri)
+  collections.json OK (46 entri)
+  jettons.json OK (1931 entri)
+RESULT: PASS — accounts/collections/jettons valid JSON
+
+===== [2] Skrip tool Python (kompilasi) =====
+RESULT: PASS — kompilasi 4 skrip tool
+
+===== [3] Test integritas registry =====
+RESULT: PASS — pytest tests/ (14 passed, 1 skipped in 0.03s)
+
+===== RINGKASAN =====
+Selesai : 2026-11-30 06:40:02 WIB
+{"gate":"noErrors","project":24,"workspace":"/home/dev/projects/repos/ton-assets","status":"pass","timestamp":"2026-11-30 06:40:02 WIB","log":"/home/dev/projects/repos/ton-assets/reports/noerrors-20261130-064001/gate.log"}
+GERBANG noErrors: PASS
