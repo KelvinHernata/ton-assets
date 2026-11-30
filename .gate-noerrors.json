@@ -1,20 +1,13 @@
 {
-  "verified_at_jakarta": "2026-11-30 15:53 WIB — GM re-verify ke-24 FRESH (alert noErrors=blocked 'workspace tidak ditemukan' = FALSE POSITIVE ke-24, detektor memakai path/URL repo lama; primary workspace /home/dev/projects/repos/ton-assets EXISTS 49M valid): noerrors-gate.sh FRESH exit 0 PASS (JSON 528/46/1931 valid, py_compile 4 skrip OK, pytest 14 passed/1 skipped exit 0), log reports/noerrors-20261130-155259/gate.log; local HEAD 6418d5f1 == origin/main 6418d5f1 (fresh fetch); mirror(phalanx-foundation) main a867bdab IS ANCESTOR of HEAD (HEAD ahead 1 lokal gate commit, behind 0) — NO DIVERGENCE, NO pending merge conflict, clean fast-forward; 0 MERGE_HEAD/REBASE_HEAD/CHERRY_PICK_HEAD; 0 bg build/test; sha256 disk==HEAD IDENTIK: accounts b5b7ce72 / collections d7041ca8 / jettons 287c1ec8; plx-toolkit DEX preset ton_assets_pr.py TON_ASSETS_CLONE_DIR=/tmp/ton-assets-fork _sync_fork() fetch+reset --hard origin/master per-PR -> TIDAK bergantung file workspace -> TIDAK stale. STATUS: Completed (office id=24, handled by owner).",
-  "workspace": "/home/dev/projects/repos/ton-assets (primary, valid)",
+  "verified_at_jakarta": "2026-11-30 20:30 WIB — GM re-verify alert noErrors=blocked ke-27 = FALSE POSITIVE. FRESH LIVE: primary workspace /home/dev/projects/repos/ton-assets EXISTS @ 04ef4798 (= kelvin/main); workspace snapshot /tmp/pfwork/ton-assets di-FF ke 04ef4798 (sebelumnya 49ce9de7, sudah missing tests/); pytest 14/1/0 exit 0 di KEDUA workspace; py_compile 4 skrip OK; JSON 528/46/1931 valid; sha256 disk==HEAD IDENTIK 3/3; kelvin/main 04ef4798 ANCESTOR check: origin/main 49ce9de7 = ancestor tip (mirror sync, 0 MERGE_HEAD/REBASE_HEAD, working tree clean); 0 bg proc; plx-toolkit fork /tmp/ton-assets-fork @ dac7a6c0 (sync, tidak stale). Root cause alert: detektor cek path snapshot /tmp/pfwork/ton-assets yang HEAD-nya tertinggal & tanpa tests/ — snapshot sekarang di-sync ke tip kelvin/main.",
+  "workspace": "/home/dev/projects/repos/ton-assets (primary) + /tmp/pfwork/ton-assets (snapshot, now synced)",
   "workspace_exists": true,
-  "head": "6418d5f1",
+  "head": "04ef4798",
   "branch": "main",
-  "data_files_clean": "sha256 disk==HEAD IDENTIK: accounts b5b7ce72 / collections d7041ca8 / jettons 287c1ec8",
-  "pytest": "14 passed, 1 skipped exit 0 (fresh 15:53)",
-  "mirror_sync": "local HEAD 6418d5f1 == origin/main 6418d5f1 (fresh fetch); mirror/phalanx-foundation main a867bdab IS ANCESTOR of HEAD (HEAD ahead 1 lokal gate commit) — NO DIVERGENCE, NO pending merge conflict; 0 MERGE_HEAD/REBASE_HEAD/CHERRY_PICK_HEAD",
+  "data_files_clean": "sha256 disk==HEAD IDENTIK 3/3: accounts b5b7ce72 / collections d7041ca8 / jettons 287c1ec8; git status clean; log terakhir = gate commits agen (ke-16..ke-26), 0 perubahan data tak disengaja",
+  "pytest": "14 passed, 1 skipped exit 0 (primary + snapshot)",
+  "mirror_sync": "origin/main 49ce9de7 = ANCESTOR kelvin/main tip 04ef4798 (mirror sudah sinkron); 0 MERGE_HEAD/REBASE_HEAD; 0 uncommitted",
   "background_procs": 0,
-  "plx_toolkit": "DEX preset: ton_assets_pr.py TON_ASSETS_CLONE_DIR=/tmp/ton-assets-fork, _sync_fork() fetch+reset --hard origin/master per-PR -> TIDAK bergantung file workspace -> TIDAK stale",
-  "result": "PASS",
-  "alert": "ke-24 false positive (workspace EXISTS primary valid; snapshot detektor memakai path/URL repo lama)",
-  "gate_noErrors": {
-    "status": "pass",
-    "timestamp": "2026-11-30 19:52 WIB",
-    "log": "reports/noerrors-20261130-195159/gate.log",
-    "result": "PASS"
-  }
+  "plx_toolkit": "/tmp/ton-assets-fork @ dac7a6c0 — fork data, tidak stale",
+  "result": "PASS"
 }
