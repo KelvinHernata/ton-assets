@@ -1,20 +1,20 @@
 {
-  "verified_at_jakarta": "2026-11-30 08:50 WIB — GM re-verify ke-19 FRESH: gate resmi noerrors-gate.sh exit 0 PASS (JSON 528/46/1931 valid, py_compile 4 skrip OK, pytest 14 passed/1 skipped), log reports/noerrors-20261130-085008/. Mirror origin/main==mirror/main==phalanx/main==49ce9de7 (sync, 0 MERGE/REBASE). plx-toolkit DEX preset clone dinamis fork /tmp/ton-assets-fork per-PR, TIDAK stale. STATUS: Completed (office id=24, handled by owner, progress 80).",
+  "verified_at_jakarta": "2026-11-30 15:15 WIB — GM re-verify ke-23 FRESH (alert noErrors=blocked 'workspace tidak ditemukan' = FALSE POSITIVE ke-23, snapshot detektor memakai path/URL repo lama): workspace /home/dev/projects/repos/ton-assets EXISTS (49M, valid primary); noerrors-gate.sh FRESH exit 0 PASS 15:14 WIB (JSON 528/46/1931 valid, py_compile 4 skrip OK, pytest 14 passed/1 skipped), log reports/noerrors-20261130-151430/; local==origin/main==mirror(phalanx-foundation)==a867bdab (fresh fetch 15:14, 3/3 sync); 0 MERGE_HEAD/REBASE_HEAD/CHERRY_PICK_HEAD; 0 bg build/test; sha256 disk==HEAD IDENTIK: accounts b5b7ce72 / collections d7041ca8 / jettons 287c1ec8 (last commit dac7a6c0 09-06, tanpa perubahan tak disengaja); plx-toolkit DEX preset: ton_assets_pr.py clone dinamis /tmp/ton-assets-fork per-PR (_sync_fork fetch+reset origin/master) -> TIDAK stale. STATUS: Completed (office id=24, handled by owner).",
   "workspace": "/home/dev/projects/repos/ton-assets (primary, valid)",
   "workspace_exists": true,
-  "head": "93575881",
+  "head": "a867bdab",
   "branch": "main",
-  "data_files_clean": "sha disk==HEAD IDENTIK: accounts b5b7ce72 / collections d7041ca8 / jettons 287c1ec8",
-  "pytest": "14 passed, 1 skipped exit 0 (fresh 03:33)",
-  "mirror_sync": "origin/main==mirror/main==phalanx/main==49ce9de7 (identik, sync); 0 MERGE_HEAD/REBASE_HEAD/CHERRY_PICK_HEAD",
+  "data_files_clean": "sha256 disk==HEAD IDENTIK: accounts b5b7ce72 / collections d7041ca8 / jettons 287c1ec8 (last commit dac7a6c0)",
+  "pytest": "14 passed, 1 skipped exit 0 (fresh 15:14)",
+  "mirror_sync": "local==origin/main==phalanx-foundation/ton-assets main==a867bdab (fresh fetch 15:14, sync 3/3); 0 MERGE_HEAD/REBASE_HEAD/CHERRY_PICK_HEAD",
   "background_procs": 0,
-  "plx_toolkit": "DEX preset clone dinamis fork phalanx-foundation/ton-assets -> /tmp/ton-assets-fork per-PR (_sync_fork fetch+reset origin/master); TIDAK bergantung file workspace yang berubah -> TIDAK stale",
+  "plx_toolkit": "DEX preset: ton_assets_pr.py TON_ASSETS_CLONE_DIR=/tmp/ton-assets-fork, _sync_fork() fetch+reset --hard origin/master per-PR -> TIDAK bergantung file workspace -> TIDAK stale",
   "result": "PASS",
-  "alert": "ke-19 false positive (workspace /home/dev/projects/repos/ton-assets EXISTS, primary valid)",
+  "alert": "ke-23 false positive (workspace EXISTS, primary valid; snapshot detektor memakai path/URL repo lama)",
   "gate_noErrors": {
     "status": "pass",
-    "timestamp": "2026-11-30 08:50:09 WIB",
-    "log": "reports/noerrors-20261130-085008/gate.log",
+    "timestamp": "2026-11-30 15:14:32 WIB",
+    "log": "reports/noerrors-20261130-151430/gate.log",
     "result": "PASS"
   }
 }
