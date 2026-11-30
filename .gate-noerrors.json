@@ -1,17 +1,18 @@
 {
   "gate": "noErrors",
   "status": "pass",
-  "checkedAt": "2026-12-01 02:50 WIB",
+  "checkedAt": "2026-12-01 03:32 WIB",
   "evidence": {
-    "pytest": "14 passed, 1 skipped, exit 0",
+    "pytest": "14 passed, 1 skipped, exit 0 (fresh run 03:31 WIB)",
     "json": {
       "accounts": "b5b7ce72 (528)",
       "collections": "d7041ca8 (46)",
       "jettons": "287c1ec8 (1931)"
     },
-    "git": "HEAD 6655cb83 == origin/main == mirror/main, disk sha == HEAD 3/3, porcelain clean",
+    "git": "HEAD 9ff6a242 == origin/main (KelvinHernata); mirror (phalanx-foundation) 6655cb83 = ancestor main, 1 di belakang, 0 ahead, 0 divergence, 0 MERGE_HEAD/REBASE",
+    "workspace": "EXISTS di /home/dev/projects/repos/ton-assets; data files clean; untracked hanya reports/ + .bak snapshot",
     "processes": "0 proses build/test background terkait",
-    "alert": "FALSE POSITIVE ke-34 — workspace EXISTS di /home/dev/projects/repos/ton-assets"
+    "alert": "FALSE POSITIVE ke-35 — workspace EXISTS; detektor memakai snapshot lama"
   },
-  "notes": "Alert 'workspace tidak ditemukan' = detektor pakai snapshot lama/path salah. Workspace path dashboard sudah benar."
+  "notes": "Alert 'workspace tidak ditemukan' = detektor pakai snapshot lama/path salah. Workspace path dashboard sudah benar. Project tetap DO NOT WORK ON — handled by owner."
 }
