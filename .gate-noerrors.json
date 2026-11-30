@@ -1,14 +1,17 @@
 {
-  "verified_at_jakarta": "2026-12-01 00:42 WIB — GM re-verify ke-31 FRESH (alert noErrors=blocked FALSE POSITIVE ke-31; root cause: detektor memakai projectUrlOrPath=URL GitHub sebagai workspacepath; dikoreksi ke /home/dev/projects/repos/ton-assets): LIVE PASS (JSON 528/46/1931 valid, HEAD 6141bf52 == origin/main == mirror/main 0 divergence, 0 merge state, 0 bg proc); plx-toolkit fork /tmp/ton-assets-fork @ dac7a6c tidak stale. STATUS: Completed (office id=24, Blocked, handled by owner).",
-  "workspace": "/home/dev/projects/repos/ton-assets (primary)",
-  "workspace_exists": true,
-  "head": "6141bf52",
-  "branch": "main",
-  "data_files_clean": "JSON valid + sha256: accounts b5b7ce72 / collections d7041ca8 / jettons 287c1ec8 (fresh 00:42)",
-  "pytest": "14 passed, 1 skipped (fresh 00:35, unchanged since)",
-  "mirror_sync": "HEAD 6141bf52 == origin/main == mirror/main (github API verified 00:42) — NO DIVERGENCE, NO pending merge; 0 MERGE_HEAD/REBASE_HEAD",
-  "background_procs": 0,
-  "plx_toolkit": "/tmp/ton-assets-fork @ dac7a6c — fork data, tidak stale",
-  "result": "PASS",
-  "alert": "ke-31 false positive — root cause diidentifikasi & dikoreksi: projectUrlOrPath URL->path lokal"
+  "gate": "noErrors",
+  "status": "pass",
+  "checkedAt": "2026-12-01 02:50 WIB",
+  "evidence": {
+    "pytest": "14 passed, 1 skipped, exit 0",
+    "json": {
+      "accounts": "b5b7ce72 (528)",
+      "collections": "d7041ca8 (46)",
+      "jettons": "287c1ec8 (1931)"
+    },
+    "git": "HEAD 6655cb83 == origin/main == mirror/main, disk sha == HEAD 3/3, porcelain clean",
+    "processes": "0 proses build/test background terkait",
+    "alert": "FALSE POSITIVE ke-34 — workspace EXISTS di /home/dev/projects/repos/ton-assets"
+  },
+  "notes": "Alert 'workspace tidak ditemukan' = detektor pakai snapshot lama/path salah. Workspace path dashboard sudah benar."
 }
