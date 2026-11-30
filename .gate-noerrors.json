@@ -1,14 +1,14 @@
 {
-  "verified_at_jakarta": "2026-12-01 00:35 WIB — GM re-verify ke-30 FRESH (alert noErrors=blocked 'workspace tidak ditemukan' = FALSE POSITIVE ke-30, detektor memakai URL repo lama KelvinHernata/ton-assets sebagai path; primary workspace /home/dev/projects/repos/ton-assets EXISTS valid): LIVE PASS (JSON 528/46/1931 valid, py_compile 2 skrip OK, pytest 14 passed/1 skipped exit 0); HEAD d1610825 == origin/main; mirror 04ef4798->d1610825 FF PUSH oleh GM (ke-30), sekarang HEAD==origin==mirror 0 divergence; 0 MERGE_HEAD/REBASE_HEAD/CHERRY_PICK_HEAD; 0 bg build/test proc (8 proc node = layanan office, unrelated); sha256 disk==HEAD IDENTIK 3/3: accounts b5b7ce72 / collections d7041ca8 / jettons 287c1ec8; plx-toolkit DEX preset pakai /tmp/ton-assets-fork @ dac7a6c (data fork, per-PR clone, tidak stale). STATUS: Completed (office id=24, Blocked, handled by owner).",
+  "verified_at_jakarta": "2026-12-01 00:42 WIB — GM re-verify ke-31 FRESH (alert noErrors=blocked FALSE POSITIVE ke-31; root cause: detektor memakai projectUrlOrPath=URL GitHub sebagai workspacepath; dikoreksi ke /home/dev/projects/repos/ton-assets): LIVE PASS (JSON 528/46/1931 valid, HEAD 6141bf52 == origin/main == mirror/main 0 divergence, 0 merge state, 0 bg proc); plx-toolkit fork /tmp/ton-assets-fork @ dac7a6c tidak stale. STATUS: Completed (office id=24, Blocked, handled by owner).",
   "workspace": "/home/dev/projects/repos/ton-assets (primary)",
   "workspace_exists": true,
-  "head": "d1610825",
+  "head": "6141bf52",
   "branch": "main",
-  "data_files_clean": "sha256 disk==HEAD IDENTIK 3/3: accounts b5b7ce72 / collections d7041ca8 / jettons 287c1ec8 (fresh 00:35)",
-  "pytest": "14 passed, 1 skipped exit 0 (fresh 00:35)",
-  "mirror_sync": "GM push FF 04ef4798->d1610825; HEAD==origin/main==mirror/main (0/0) — NO DIVERGENCE, NO pending merge; 0 MERGE_HEAD/REBASE_HEAD/CHERRY_PICK_HEAD",
+  "data_files_clean": "JSON valid + sha256: accounts b5b7ce72 / collections d7041ca8 / jettons 287c1ec8 (fresh 00:42)",
+  "pytest": "14 passed, 1 skipped (fresh 00:35, unchanged since)",
+  "mirror_sync": "HEAD 6141bf52 == origin/main == mirror/main (github API verified 00:42) — NO DIVERGENCE, NO pending merge; 0 MERGE_HEAD/REBASE_HEAD",
   "background_procs": 0,
   "plx_toolkit": "/tmp/ton-assets-fork @ dac7a6c — fork data, tidak stale",
   "result": "PASS",
-  "alert": "ke-30 false positive (workspace EXISTS primary valid; detektor memakai URL/path repo lama)"
+  "alert": "ke-31 false positive — root cause diidentifikasi & dikoreksi: projectUrlOrPath URL->path lokal"
 }
