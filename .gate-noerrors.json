@@ -1,14 +1,14 @@
 {
-  "verified_at_jakarta": "2026-12-01 00:02 WIB — GM re-verify ke-28 FRESH (alert noErrors=blocked 'workspace tidak ditemukan' = FALSE POSITIVE ke-28, detektor memakai URL repo lama sebagai path; primary workspace /home/dev/projects/repos/ton-assets EXISTS valid): noerrors-gate.sh FRESH exit 0 PASS (JSON 528/46/1931 valid, py_compile 4 skrip OK, pytest 14 passed/1 skipped exit 0), log reports/noerrors-20261130-232110/gate.log; FF pull origin/main 04ef4798->30cf9e77 (ke-27), HEAD==origin==mirror 0 divergence; 0 MERGE_HEAD/REBASE_HEAD/CHERRY_PICK_HEAD; 0 bg build/test proc; sha256 disk==HEAD IDENTIK: accounts b5b7ce72 / collections d7041ca8 / jettons 287c1ec8; plx-toolkit DEX preset TON_ASSETS_CLONE_DIR=/tmp/ton-assets-fork per-PR sync TIDAK stale. STATUS: Completed (office id=24, handled by owner).",
-  "workspace": "/home/dev/projects/repos/ton-assets (primary) + /tmp/pfwork/ton-assets (snapshot, now synced)",
+  "verified_at_jakarta": "2026-12-01 00:35 WIB — GM re-verify ke-30 FRESH (alert noErrors=blocked 'workspace tidak ditemukan' = FALSE POSITIVE ke-30, detektor memakai URL repo lama KelvinHernata/ton-assets sebagai path; primary workspace /home/dev/projects/repos/ton-assets EXISTS valid): LIVE PASS (JSON 528/46/1931 valid, py_compile 2 skrip OK, pytest 14 passed/1 skipped exit 0); HEAD d1610825 == origin/main; mirror 04ef4798->d1610825 FF PUSH oleh GM (ke-30), sekarang HEAD==origin==mirror 0 divergence; 0 MERGE_HEAD/REBASE_HEAD/CHERRY_PICK_HEAD; 0 bg build/test proc (8 proc node = layanan office, unrelated); sha256 disk==HEAD IDENTIK 3/3: accounts b5b7ce72 / collections d7041ca8 / jettons 287c1ec8; plx-toolkit DEX preset pakai /tmp/ton-assets-fork @ dac7a6c (data fork, per-PR clone, tidak stale). STATUS: Completed (office id=24, Blocked, handled by owner).",
+  "workspace": "/home/dev/projects/repos/ton-assets (primary)",
   "workspace_exists": true,
-  "head": "30cf9e77",
+  "head": "d1610825",
   "branch": "main",
-  "data_files_clean": "sha256 disk==HEAD IDENTIK: accounts b5b7ce72 / collections d7041ca8 / jettons 287c1ec8 (fresh 00:02)",
-  "pytest": "14 passed, 1 skipped exit 0 (fresh 23:21)",
-  "mirror_sync": "HEAD 30cf9e77 == origin/main == mirror/main (0/0 both, fresh fetch) — NO DIVERGENCE, NO pending merge conflict; 0 MERGE_HEAD/REBASE_HEAD/CHERRY_PICK_HEAD",
+  "data_files_clean": "sha256 disk==HEAD IDENTIK 3/3: accounts b5b7ce72 / collections d7041ca8 / jettons 287c1ec8 (fresh 00:35)",
+  "pytest": "14 passed, 1 skipped exit 0 (fresh 00:35)",
+  "mirror_sync": "GM push FF 04ef4798->d1610825; HEAD==origin/main==mirror/main (0/0) — NO DIVERGENCE, NO pending merge; 0 MERGE_HEAD/REBASE_HEAD/CHERRY_PICK_HEAD",
   "background_procs": 0,
-  "plx_toolkit": "/tmp/ton-assets-fork @ dac7a6c0 — fork data, tidak stale",
+  "plx_toolkit": "/tmp/ton-assets-fork @ dac7a6c — fork data, tidak stale",
   "result": "PASS",
-  "alert": "ke-28 false positive (workspace EXISTS primary valid; snapshot detektor memakai URL/path repo lama)"
+  "alert": "ke-30 false positive (workspace EXISTS primary valid; detektor memakai URL/path repo lama)"
 }
