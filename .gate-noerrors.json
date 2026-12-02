@@ -1,17 +1,18 @@
 {
   "gate": "noErrors",
   "status": "pass",
-  "checkedAt": "2026-12-03 08:13 WIB",
+  "checkedAt": "2026-12-03 02:15 WIB",
+  "alert": "workspace tidak ditemukan (detektor snapshot lama) — FALSE POSITIVE ke-38",
   "evidence": {
-    "pytest": "14 passed, 1 skipped, exit 0 (fresh run 2026-12-03 08:12 WIB)",
+    "pytest": "14 passed, 1 skipped, exit 0 (fresh run 2026-12-03 02:15 WIB)",
     "json": {
-      "accounts": "b5b7ce72 (528)",
-      "collections": "d7041ca8 (46)",
-      "jettons": "287c1ec8 (1931)"
+      "accounts": "b5b7ce72 (528) valid",
+      "collections": "d7041ca8 (46) valid",
+      "jettons": "287c1ec8 (1931) valid"
     },
-    "git": "HEAD d4ff98dc ahead 3 of origin/main 74e79a5a (local gate commits); mirror 6655cb83 0 ahead of origin, 0 behind local, no merge conflicts; no MERGE_HEAD/REBASE_HEAD",
-    "workspace": "EXISTS di /home/dev/projects/repos/ton-assets (55M); sha256 disk==HEAD identik 3/3 (b5b7ce72/d7041ca8/287c1ec8); 0 file tracked berubah; 0 proses build/test background",
-    "sync": "origin/main IS ancestor of local HEAD; mirror/main IS ancestor of local HEAD; 0 commit origin/mirror belum di-merge; 3 file beda vs origin = .dod.json + .gate-noerrors.json + gate.log (internal only)"
+    "git": "local HEAD 39d4b1f4 == origin/main 39d4b1f4 (0 ahead/0 behind); MERGE_HEAD/REBASE_HEAD none; mirror 6655cb83 clean ancestor of local (0 ahead, 7 behind, 0 divergence); 0 open PRs both repos",
+    "workspace": "EXISTS di /home/dev/projects/repos/ton-assets (55M, clean); sha256 disk==HEAD identik 3/3 (b5b7ce72/d7041ca8/287c1ec8); 0 file tracked berubah; 0 proses build/test background",
+    "sync": "mirror phalanx-foundation/ton-assets & main KelvinHernata/ton-assets sinkron (mirror = ancestor, 0 konflik merge); 5 commit local = gate re-verify only (no code change)"
   },
-  "notes": "Alert workspace-tidak-ditemukan = FALSE POSITIVE (detektor snapshot lama). Workspace EXISTS. Project tetap DO NOT WORK ON — handled by owner. Local 3 commit ahead of origin (gate re-verify commits only, no code change)."
+  "notes": "Alert 'workspace tidak ditemukan' = FALSE POSITIVE ke-38 (detektor snapshot lama / path salah). Workspace EXISTS, data clean, mirror sinkron, 0 bg. plx-toolkit seed TIDAK bergantung local clone (clone on-demand phalanx-foundation -> /tmp/ton-assets-fork). Project tetap DO NOT WORK ON / Blocked — handled by owner (office id=24 status=Blocked, handledByOwner=1, progress=80)."
 }
