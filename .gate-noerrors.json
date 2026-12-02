@@ -1,18 +1,19 @@
 {
-  "gate": "noErrors",
-  "status": "pass",
-  "checkedAt": "2026-12-03 03:43 WIB",
-  "alert": "workspace tidak ditemukan (detektor snapshot lama) — FALSE POSITIVE ke-39",
-  "evidence": {
-    "pytest": "14 passed, 1 skipped, exit 0 (fresh run 2026-12-03 03:43 WIB di fresh clone /tmp/ton-assets-check, HEAD eb30e76)",
-    "json": {
-      "accounts": "8b3aea1c (528) valid",
-      "collections": "e63d3c3e (46) valid",
-      "jettons": "c84b8911 (1931) valid"
-    },
-    "git": "local HEAD eb30e76 == origin/main eb30e76 (0/0); MERGE_HEAD/REBASE_HEAD none; mirror phalanx-foundation == eb30e76 (0 ahead/0 behind, identik); 0 open PRs di kedua repo; hanya untracked .bak files (bukan perubahan data)",
-    "workspace": "EXISTS di /home/dev/projects/repos/ton-assets (55M, clean); sha disk==HEAD identik 3/3; 0 proses build/test terkait di background (ton_farming_loop.py berjalan di workspace LAIN .openclaw/workspace/scripts, tidak menyentuh repo ini)",
-    "seed": "plx-toolkit seed DEX (dexes.py) py_compile OK di fresh clone — tidak stale, tidak bergantung local clone (on-demand clone ke /tmp)"
-  },
-  "notes": "Alert 'workspace tidak ditemukan' = FALSE POSITIVE ke-39 (detektor snapshot lama / path salah). Workspace EXISTS, data clean, mirror identik HEAD, 0 bg. Project tetap DO NOT WORK ON / Blocked — handled by owner (office id=24 status=Blocked, handledByOwner=1, progress=80)."
+ "gate": "noErrors",
+ "status": "pass",
+ "checkedAt": "2026-12-03 05:43 WIB",
+ "alert": "workspace tidak ditemukan (detektor snapshot lama) — FALSE POSITIVE ke-41",
+ "evidence": {
+  "workspace": "EXISTS /home/dev/projects/repos/ton-assets (path dashboard id=24 sudah benar)",
+  "json": "3/3 valid — accounts 528, collections 46, jettons 1931",
+  "sha256": "disk==HEAD @ 44664650 (b5b7ce72/d7041ca8/287c1ec8) — 0 perubahan sejak 04:22 WIB",
+  "git": "HEAD==origin/main (0/0); mirror/main 1 ahead (eb30e76b commit gate internal), 0 divergence, 0 MERGE_HEAD/REBASE_HEAD, 0 lock",
+  "bg": "0 proses build/test terkait (1 match = proses hermes alert ini sendiri)",
+  "pytest": "14 passed, 1 skipped, exit 0 (fresh 05:43)",
+  "py_compile": "generator.py parser.py dexes.py utlis.py — 4/4 OK",
+  "seed": "plx-toolkit on-demand clone (tidak on-host); core files clean di HEAD — tidak ada in-progress changes, tidak stale",
+  "note_todos": "5 todo disk: t1-t5 done=true (t4: mirror SUDAH DIGABUNG ke origin; mirror 1 ahead hanyalah commit gate internal, bukan drift data)"
+ },
+ "rootCause": "Detektor noErrors membaca snapshot lama yang menunjuk path workspace tidak ada; workspace asli ada, sehat, dan DO NOT WORK ON (handled by owner). Perbaiki di detektor, bukan di project.",
+ "status_project": "DO NOT WORK ON — Blocked — handled by owner"
 }
