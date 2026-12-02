@@ -1,17 +1,17 @@
 {
   "gate": "noErrors",
   "status": "pass",
-  "checkedAt": "2026-12-03 00:13 WIB",
+  "checkedAt": "2026-12-03 08:13 WIB",
   "evidence": {
-    "pytest": "14 passed, 1 skipped, exit 0 (fresh run 2026-12-03 00:13 WIB)",
+    "pytest": "14 passed, 1 skipped, exit 0 (fresh run 2026-12-03 08:12 WIB)",
     "json": {
       "accounts": "b5b7ce72 (528)",
       "collections": "d7041ca8 (46)",
       "jettons": "287c1ec8 (1931)"
     },
-    "git": "HEAD 16969549 ahead 1 of origin/main 74e79a5a (local gate commit); mirror 6655cb83 0 ahead of origin, no merge conflicts; no MERGE_HEAD/REBASE_HEAD",
-    "workspace": "EXISTS di /home/dev/projects/repos/ton-assets; sha256 disk==origin blob identik 3/3",
-    "processes": "0 proses build/test background terkait (ps dicek live)"
+    "git": "HEAD d4ff98dc ahead 3 of origin/main 74e79a5a (local gate commits); mirror 6655cb83 0 ahead of origin, 0 behind local, no merge conflicts; no MERGE_HEAD/REBASE_HEAD",
+    "workspace": "EXISTS di /home/dev/projects/repos/ton-assets (55M); sha256 disk==HEAD identik 3/3 (b5b7ce72/d7041ca8/287c1ec8); 0 file tracked berubah; 0 proses build/test background",
+    "sync": "origin/main IS ancestor of local HEAD; mirror/main IS ancestor of local HEAD; 0 commit origin/mirror belum di-merge; 3 file beda vs origin = .dod.json + .gate-noerrors.json + gate.log (internal only)"
   },
-  "notes": "Alert 'workspace tidak ditemukan' = FALSE POSITIVE (detektor snapshot lama). Workspace path dashboard sudah benar. Project tetap DO NOT WORK ON — handled by owner."
+  "notes": "Alert workspace-tidak-ditemukan = FALSE POSITIVE (detektor snapshot lama). Workspace EXISTS. Project tetap DO NOT WORK ON — handled by owner. Local 3 commit ahead of origin (gate re-verify commits only, no code change)."
 }
