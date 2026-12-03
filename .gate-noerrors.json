@@ -1,16 +1,18 @@
 {
  "gate": "noErrors",
  "status": "pass",
- "checkedAt": "2026-12-03 11:45 WIB",
- "alert": "FALSE POSITIVE ke-49 — detektor membaca snapshot lama 'workspace tidak ditemukan'; workspace EXIST dan sehat",
+ "checkedAt": "2026-12-03 12:42 WIB",
+ "alert": "FALSE POSITIVE ke-50 — detektor membaca snapshot lama 'workspace tidak ditemukan'; workspace EXIST dan sehat",
  "evidence": {
-  "workspace": "EXISTS /home/dev/projects/repos/ton-assets — accounts 528, collections 46, jettons 1931 (JSON 3/3 valid fresh)",
-  "git": "HEAD 6f7dfd7e == origin/main == phalanx/main (live fetch 11:45), 0 MERGE_HEAD/REBASE_HEAD, 0 open PR",
-  "pytest": "14 passed, 1 skipped, exit 0 (fresh run 11:45)",
-  "core_files": "git status 0 perubahan pada accounts.json/collections.json/jettons.json; hanya untracked reports/noerrors-* (internal)",
-  "bg": "0 proses build/test background terkait",
-  "seed": "plx-toolkit DEX preset on-demand clone (tidak on-host); dexes.py clean di HEAD — tidak stale"
+  "workspace": "EXISTS /home/dev/projects/repos/ton-assets — accounts.json 528 entri, collections.json 46, jettons.json 1931 (JSON 3/3 valid; sha256 disk == HEAD identik; commit terakhir core files 2026-06-09 12:36 WIB dac7a6c0 — tidak ada perubahan sejak)",
+  "git": "HEAD cf00eec1 == origin/main (KelvinHernata) == phalanx/main (phalanx-foundation) — live fetch 12:42, 0 MERGE_HEAD/REBASE_HEAD, 0 konflik merge; working tree bersih pada file core (hanya untracked reports/noerrors-*)",
+  "pytest": "14 passed, 1 skipped, exit 0 (fresh run 12:42)",
+  "compile": "py_compile 4/4 OK (dexes.py, generator.py, parser.py, utlis.py)",
+  "core_files": "git status: 0 perubahan pada accounts.json/collections.json/jettons.json; log terakhir = regen rutin Jun 2026, tidak ada perubahan tak disengaja menjelang penandaan Blocked",
+  "bg": "0 proses build/test background terkait repo ini (plx-toolkit docker hanya worker indexer, tidak menyentuh repo lokal)",
+  "seed": "plx-toolkit DEX preset tidak bergantung file repo ini; dexes.py clean di HEAD — tidak stale",
+  "gate_script": "bash scripts/noerrors-gate.sh exit 0, timestamp 2026-12-03 12:42:35 WIB, log reports/noerrors-20261203-124234/gate.log"
  },
- "rootCause": "Detektor noErrors memakai snapshot path lama yang tidak ada di host; workspace asli ada dan sehat. DO NOT WORK ON — handled by owner.",
- "status_project": "DO NOT WORK ON — Blocked — handled by owner"
+ "rootCause": "Detektor noErrors memakai snapshot path lama ('workspace tidak ditemukan') yang tidak sesuai path aktual /home/dev/projects/repos/ton-assets di host. Workspace asli ada dan sehat — alert = false positive ke-50.",
+ "status_project": "DO NOT WORK ON — Blocked — handled by owner (office id=24 status=Blocked, handledByOwner=1)"
 }
