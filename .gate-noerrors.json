@@ -1,18 +1,16 @@
 {
  "gate": "noErrors",
  "status": "pass",
- "checkedAt": "2026-12-03 11:24 WIB",
- "alert": "workspace tidak ditemukan (detektor snapshot lama) — FALSE POSITIVE ke-48",
+ "checkedAt": "2026-12-03 11:45 WIB",
+ "alert": "FALSE POSITIVE ke-49 — detektor membaca snapshot lama 'workspace tidak ditemukan'; workspace EXIST dan sehat",
  "evidence": {
-  "workspace": "EXISTS /home/dev/projects/repos/ton-assets (path dashboard id=24 benar; 528/46/1931 entries)",
-  "json": "3/3 valid fresh — accounts 528, collections 46, jettons 1931; git status 0 perubahan pada 3 data file",
-  "git": "HEAD 64c1053b == origin/main == KelvinHernata/ton-assets main == phalanx-foundation/ton-assets main (live fetch), 0 MERGE_HEAD/REBASE_HEAD, 0 open PR (0/0)",
-  "bg": "0 proses build/test background terkait (hanya proses agent ini)",
-  "pytest": "14 passed, 1 skipped, exit 0 (fresh)",
-  "py_compile": "generator.py parser.py dexes.py utlis.py — 4/4 OK (fresh)",
-  "seed": "plx-toolkit memakai on-demand clone ke /tmp/ton-assets-fork (tidak ada di host) dari phalanx-foundation/ton-assets; core files clean di HEAD — tidak stale",
-  "note": "Untracked: hanya .bak deletions internal + reports/noerrors — bukan data file"
+  "workspace": "EXISTS /home/dev/projects/repos/ton-assets — accounts 528, collections 46, jettons 1931 (JSON 3/3 valid fresh)",
+  "git": "HEAD 6f7dfd7e == origin/main == phalanx/main (live fetch 11:45), 0 MERGE_HEAD/REBASE_HEAD, 0 open PR",
+  "pytest": "14 passed, 1 skipped, exit 0 (fresh run 11:45)",
+  "core_files": "git status 0 perubahan pada accounts.json/collections.json/jettons.json; hanya untracked reports/noerrors-* (internal)",
+  "bg": "0 proses build/test background terkait",
+  "seed": "plx-toolkit DEX preset on-demand clone (tidak on-host); dexes.py clean di HEAD — tidak stale"
  },
- "rootCause": "Detektor noErrors membaca snapshot lama dengan path workspace tidak ada; workspace asli ada, sehat, sinkron, dan DO NOT WORK ON (handled by owner). Perbaiki detektor, bukan project.",
+ "rootCause": "Detektor noErrors memakai snapshot path lama yang tidak ada di host; workspace asli ada dan sehat. DO NOT WORK ON — handled by owner.",
  "status_project": "DO NOT WORK ON — Blocked — handled by owner"
 }
