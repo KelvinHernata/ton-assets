@@ -1,19 +1,18 @@
 {
  "gate": "noErrors",
  "status": "pass",
- "checkedAt": "2026-12-03 10:42 WIB",
- "alert": "workspace tidak ditemukan (detektor snapshot lama) — FALSE POSITIVE ke-47",
+ "checkedAt": "2026-12-03 11:24 WIB",
+ "alert": "workspace tidak ditemukan (detektor snapshot lama) — FALSE POSITIVE ke-48",
  "evidence": {
-  "workspace": "EXISTS /home/dev/projects/repos/ton-assets (path dashboard id=24 benar)",
-  "json": "3/3 valid — accounts 528, collections 46, jettons 1931",
-  "sha256": "disk==HEAD @ 44664650 (b5b7ce72/d7041ca8/287c1ec8) — 0 perubahan sejak 04:22 WIB",
-  "git": "HEAD 25bed54f: main==origin/main (0/0) DAN main==mirror/main (0/0, live fetch 10:42), 0 MERGE_HEAD/REBASE_HEAD",
-  "bg": "0 proses build/test terkait",
-  "pytest": "14 passed, 1 skipped, exit 0 (fresh 10:42)",
-  "py_compile": "generator.py parser.py dexes.py utlis.py — 4/4 OK",
-  "seed": "plx-toolkit on-demand clone (tidak on-host); core files clean di HEAD — tidak ada in-progress changes, tidak stale",
-  "note_todos": "5 todo disk: t1-t5 done=true (t4: mirror SUDAH DIGABUNG ke origin; mirror 1 ahead hanyalah commit gate internal, bukan drift data)"
+  "workspace": "EXISTS /home/dev/projects/repos/ton-assets (path dashboard id=24 benar; 528/46/1931 entries)",
+  "json": "3/3 valid fresh — accounts 528, collections 46, jettons 1931; git status 0 perubahan pada 3 data file",
+  "git": "HEAD 64c1053b == origin/main == KelvinHernata/ton-assets main == phalanx-foundation/ton-assets main (live fetch), 0 MERGE_HEAD/REBASE_HEAD, 0 open PR (0/0)",
+  "bg": "0 proses build/test background terkait (hanya proses agent ini)",
+  "pytest": "14 passed, 1 skipped, exit 0 (fresh)",
+  "py_compile": "generator.py parser.py dexes.py utlis.py — 4/4 OK (fresh)",
+  "seed": "plx-toolkit memakai on-demand clone ke /tmp/ton-assets-fork (tidak ada di host) dari phalanx-foundation/ton-assets; core files clean di HEAD — tidak stale",
+  "note": "Untracked: hanya .bak deletions internal + reports/noerrors — bukan data file"
  },
- "rootCause": "Detektor noErrors membaca snapshot lama yang menunjuk path workspace tidak ada; workspace asli ada, sehat, dan DO NOT WORK ON (handled by owner). Perbaiki di detektor, bukan di project.",
+ "rootCause": "Detektor noErrors membaca snapshot lama dengan path workspace tidak ada; workspace asli ada, sehat, sinkron, dan DO NOT WORK ON (handled by owner). Perbaiki detektor, bukan project.",
  "status_project": "DO NOT WORK ON — Blocked — handled by owner"
 }
