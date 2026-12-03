@@ -1,15 +1,15 @@
 {
  "gate": "noErrors",
  "status": "pass",
- "checkedAt": "2026-12-03 05:43 WIB",
- "alert": "workspace tidak ditemukan (detektor snapshot lama) — FALSE POSITIVE ke-41",
+ "checkedAt": "2026-12-03 10:03 WIB",
+ "alert": "workspace tidak ditemukan (detektor snapshot lama) — FALSE POSITIVE ke-46",
  "evidence": {
   "workspace": "EXISTS /home/dev/projects/repos/ton-assets (path dashboard id=24 sudah benar)",
   "json": "3/3 valid — accounts 528, collections 46, jettons 1931",
   "sha256": "disk==HEAD @ 44664650 (b5b7ce72/d7041ca8/287c1ec8) — 0 perubahan sejak 04:22 WIB",
-  "git": "HEAD==origin/main (0/0); mirror/main 1 ahead (eb30e76b commit gate internal), 0 divergence, 0 MERGE_HEAD/REBASE_HEAD, 0 lock",
+  "git": "HEAD c6d11d0c: main==origin/main (0/0) DAN main==mirror/main (0/0, live fetch 10:03), 0 MERGE_HEAD/REBASE_HEAD, 0 lock",
   "bg": "0 proses build/test terkait (1 match = proses hermes alert ini sendiri)",
-  "pytest": "14 passed, 1 skipped, exit 0 (fresh 05:43)",
+  "pytest": "14 passed, 1 skipped, exit 0 (fresh 10:03)",
   "py_compile": "generator.py parser.py dexes.py utlis.py — 4/4 OK",
   "seed": "plx-toolkit on-demand clone (tidak on-host); core files clean di HEAD — tidak ada in-progress changes, tidak stale",
   "note_todos": "5 todo disk: t1-t5 done=true (t4: mirror SUDAH DIGABUNG ke origin; mirror 1 ahead hanyalah commit gate internal, bukan drift data)"
